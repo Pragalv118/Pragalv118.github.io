@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital SAT Practice — Two Full Tests</title>
+<meta name="description" content="Two full-length, original Digital SAT-style practice tests with adaptive Module 2, timer, review and score report.">
+<link rel="stylesheet" href="css/style.css">
+<script>(function(){var t=localStorage.getItem('satprac-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');})();</script>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">Digital SAT Practice</span>
+  <button class="btn small" id="themeBtn">☾ Dark</button>
+</header>
+<main class="wrap">
+  <h1>Two full Digital SAT practice tests</h1>
+  <p>Original questions written in the style, structure and difficulty range of the Digital SAT. Each test has four timed modules and an adaptive Module 2, just like Bluebook. After each module and at the end you get explanations, a review by skill, and a rough score estimate.</p>
+
+  <div class="grid2">
+    <div class="card">
+      <h2 style="margin-top:0">Practice Test A</h2>
+      <p class="small muted">98 questions · 2 h 14 min + optional break</p>
+      <p id="statusA" class="small"></p>
+      <div class="row"><a class="btn primary" href="test.html?t=A" id="goA">Start Test A</a><button class="btn small danger" data-reset="A">Reset</button></div>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Practice Test B</h2>
+      <p class="small muted">98 questions · 2 h 14 min + optional break</p>
+      <p id="statusB" class="small"></p>
+      <div class="row"><a class="btn primary" href="test.html?t=B" id="goB">Start Test B</a><button class="btn small danger" data-reset="B">Reset</button></div>
+    </div>
+  </div>
+
+  <h2>Test structure and timing</h2>
+  <div class="card table-scroll">
+    <table>
+      <tr><th>#</th><th>Module</th><th>Questions</th><th>Time</th></tr>
+      <tr><td>1</td><td>Reading and Writing, Module 1</td><td>27</td><td>32 min</td></tr>
+      <tr><td>2</td><td>Reading and Writing, Module 2 (adaptive)</td><td>27</td><td>32 min</td></tr>
+      <tr><td></td><td class="muted">Break (optional here)</td><td></td><td class="muted">10 min</td></tr>
+      <tr><td>3</td><td>Math, Module 1</td><td>22</td><td>35 min</td></tr>
+      <tr><td>4</td><td>Math, Module 2 (adaptive)</td><td>22</td><td>35 min</td></tr>
+      <tr><td></td><td><b>Total</b></td><td><b>98</b></td><td><b>2 h 14 min</b></td></tr>
+    </table>
+    <p class="small muted">Adaptive rule on this site: about 70% or more correct on Module 1 → harder Module 2; otherwise easier Module 2. (The real cut-off is not published.) Math modules link to the <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos graphing calculator</a> and include a reference sheet; about 1 in 4 Math questions asks you to type your answer.</p>
+  </div>
+
+  <h2>What the official blueprint says gets tested most</h2>
+  <p class="note"><b>Based on official test blueprint frequency, not a prediction of actual questions.</b> Nobody can know the specific questions on your test. What we can do is practise the skills in the same proportions as the real exam, which is how both tests here are built.</p>
+  <div class="card table-scroll">
+    <table>
+      <tr><th>Rank</th><th>Skill</th><th>How often (official specs)</th></tr>
+      <tr><td>1</td><td>R&amp;W: Words in context</td><td>Largest question type in Craft and Structure (~28% of R&amp;W)</td></tr>
+      <tr><td>2</td><td>R&amp;W: Boundaries (punctuation)</td><td>About half of Standard English Conventions (~26%)</td></tr>
+      <tr><td>3</td><td>R&amp;W: Form, structure, sense (agreement, verb forms)</td><td>Other half of Conventions</td></tr>
+      <tr><td>4</td><td>Math: Linear equations and functions, word problems</td><td>Algebra ≈ 35% of Math</td></tr>
+      <tr><td>5</td><td>Math: Nonlinear functions (quadratic, exponential)</td><td>Advanced Math ≈ 35% of Math</td></tr>
+      <tr><td>6</td><td>R&amp;W: Transitions</td><td>About 2–3 per module</td></tr>
+      <tr><td>7</td><td>R&amp;W: Command of evidence (text, tables, graphs)</td><td>Largest part of Information and Ideas (~26%)</td></tr>
+      <tr><td>8</td><td>Math: Systems of linear equations</td><td>Regular part of Algebra</td></tr>
+      <tr><td>9</td><td>Math: Quadratics incl. discriminant</td><td>Regular part of Advanced Math</td></tr>
+      <tr><td>10</td><td>R&amp;W: Rhetorical synthesis (notes)</td><td>About 2–3 per module, at the end</td></tr>
+    </table>
+  </div>
+
+  <h2>Domain weights used in each test</h2>
+  <div class="grid2">
+    <div class="card"><h3 style="margin-top:0">Reading and Writing (54)</h3>
+      <table>
+        <tr><td>Craft and Structure</td><td>~28%</td></tr>
+        <tr><td>Information and Ideas</td><td>~26%</td></tr>
+        <tr><td>Standard English Conventions</td><td>~26%</td></tr>
+        <tr><td>Expression of Ideas</td><td>~20%</td></tr>
+      </table></div>
+    <div class="card"><h3 style="margin-top:0">Math (44)</h3>
+      <table>
+        <tr><td>Algebra</td><td>~35%</td></tr>
+        <tr><td>Advanced Math</td><td>~35%</td></tr>
+        <tr><td>Problem-Solving and Data Analysis</td><td>~15%</td></tr>
+        <tr><td>Geometry and Trigonometry</td><td>~15%</td></tr>
+      </table></div>
+  </div>
+
+  <h2>Tips for tonight</h2>
+  <div class="card small">
+    <ul>
+      <li>Take a test in one sitting, in a quiet room, with the timer on. Use the Desmos link for Math, just as you will in Bluebook.</li>
+      <li>Never leave a question blank: there is no penalty for guessing.</li>
+      <li>After the test, start with the "Focus on these topics next" list, and read the <b>trap</b> notes on every question you missed.</li>
+      <li>Get some sleep. A rested brain is worth more than one more practice module.</li>
+    </ul>
+  </div>
+  <p class="small muted">All questions on this site are original practice material. Researchers, studies and story characters named in passages are fictional unless they describe well-known historical or scientific facts. SAT® is a trademark registered by the College Board, which is not affiliated with and does not endorse this site. Blueprint figures come from the College Board's published Digital SAT specifications; sources are listed in <a href="research/blueprint.md">research/blueprint.md</a>.</p>
+</main>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  const labels = { rw1: 'Reading and Writing, Module 1', rw2: 'Reading and Writing, Module 2', m1: 'Math, Module 1', m2: 'Math, Module 2' };
+  ['A', 'B'].forEach(t => {
+    const st = SAT.loadState(t), el = document.getElementById('status' + t), go = document.getElementById('go' + t);
+    if (!st || st.phase === 'intro') { el.textContent = 'Not started.'; return; }
+    if (st.phase === 'done') { el.innerHTML = '<span class="pill good">Completed</span> Open it to see the score report and review.'; go.textContent = 'View report'; return; }
+    const key = SAT.SEQ[st.mi].key;
+    el.innerHTML = '<span class="pill flag">In progress</span> ' + (st.phase === 'break' ? 'Break before Math' : labels[key]);
+    go.textContent = 'Continue Test ' + t;
+  });
+  document.querySelectorAll('[data-reset]').forEach(b => b.onclick = () => {
+    const t = b.dataset.reset;
+    if (confirm('Reset Practice Test ' + t + '? All answers and timers for this test will be deleted.')) { SAT.resetState(t); location.reload(); }
+  });
+})();
+</script>
+</body>
+</html>

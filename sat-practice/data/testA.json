@@ -1,0 +1,2771 @@
+{
+ "id": "A",
+ "title": "Practice Test A",
+ "version": "f06e48389e",
+ "questions": [
+  {
+   "id": "A-rw1-01",
+   "module": "rw1",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Although the old bridge looked sturdy from the riverbank, engineers who inspected it found that decades of salt spray had ______ its steel supports, leaving several beams too weak to carry heavy trucks.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "corroded",
+    "decorated",
+    "reinforced",
+    "measured"
+   ],
+   "answer": "A",
+   "explanation": "Salt spray is something that eats away at steel, and the result is beams that are \"too weak.\" <i>Corroded</i> (gradually destroyed by chemical action) fits both clues.",
+   "trap": "<i>Reinforced</i> (C) is the opposite of what happened. It may tempt you because the bridge \"looked sturdy,\" but the word \"Although\" signals that the reality was different from how it looked."
+  },
+  {
+   "id": "A-rw1-02",
+   "module": "rw1",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Early reviewers of the novel were sharply ______: some praised its daring, fragmented structure as a breakthrough, while others dismissed the same structure as needlessly confusing.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "anonymous",
+    "indifferent",
+    "divided",
+    "unanimous"
+   ],
+   "answer": "C",
+   "explanation": "The colon tells you the second half explains the blank: some reviewers praised the book and others dismissed it. Reviewers who disagree are <i>divided</i>.",
+   "trap": "<i>Indifferent</i> (B) means not caring. These reviewers had strong opinions (praised vs. dismissed), so they were not indifferent. <i>Unanimous</i> (D) is the exact opposite of what the text describes."
+  },
+  {
+   "id": "A-rw1-03",
+   "module": "rw1",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Biologist Ana Ferreira is careful not to overstate her findings. Although her recordings suggest that tree frogs near busy roads raise the pitch of their calls to be heard over traffic, she describes this conclusion as ______, noting that recordings from many more sites are needed before it can be confirmed.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "definitive",
+    "irrelevant",
+    "provisional",
+    "sensational"
+   ],
+   "answer": "C",
+   "explanation": "Ferreira is \"careful not to overstate,\" and says more data are needed \"before it can be confirmed.\" A conclusion that is accepted for now but may change is <i>provisional</i>.",
+   "trap": "<i>Definitive</i> (A) means final and certain, which contradicts her statement that the result still needs confirmation. <i>Sensational</i> (D) is the kind of overstatement she is avoiding."
+  },
+  {
+   "id": "A-rw1-04",
+   "module": "rw1",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>When the two neighboring countries asked the ambassador whether her government supported the proposed border agreement, her reply was so ______ that officials on both sides claimed it supported their own position.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "hostile",
+    "ambiguous",
+    "brief",
+    "emphatic"
+   ],
+   "answer": "B",
+   "explanation": "If both sides could read the same reply as supporting them, the reply must have been open to more than one interpretation, which is the meaning of <i>ambiguous</i>.",
+   "trap": "<i>Emphatic</i> (D) means forceful and clear. A clear statement could not be claimed by both sides. <i>Brief</i> (C) describes length, but a short reply can still be perfectly clear."
+  },
+  {
+   "id": "A-rw1-05",
+   "module": "rw1",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Historian Tomasz Wierzbicki argues that medieval craft guilds have often been portrayed unfairly as ______ organizations that blocked every new technique. In fact, he notes, several guilds paid members to travel abroad and bring back improved methods of weaving and metalworking.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "lucrative",
+    "hidebound",
+    "cosmopolitan",
+    "innovative"
+   ],
+   "answer": "B",
+   "explanation": "The blank describes the unfair portrayal: organizations that \"blocked every new technique.\" <i>Hidebound</i> means rigidly attached to old ways and resistant to change, which matches that portrayal. The second sentence then corrects it.",
+   "trap": "<i>Innovative</i> (D) describes what Wierzbicki thinks the guilds really were, not the unfair portrayal in the blank. Always ask whose view the blank belongs to. <i>Cosmopolitan</i> (C) echoes the travel abroad but does not fit \"blocked every new technique.\""
+  },
+  {
+   "id": "A-rw1-06",
+   "module": "rw1",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>For much of the twentieth century, astronomers assumed that Saturn's rings formed along with the planet itself, roughly 4.5 billion years ago. Measurements from the Cassini spacecraft, however, showed that the ring material is remarkably clean, with surprisingly little of the dark dust that constantly rains onto it from space. Because this dust should darken the rings steadily over time, some researchers now argue that the rings may be only a few hundred million years old.</p>",
+   "question": "Which choice best describes the overall structure of the text?",
+   "choices": [
+    "It compares two planets' rings and argues that both formed at the same time.",
+    "It explains how a spacecraft collected data and then lists the instruments it carried.",
+    "It presents a long-held view, describes evidence that challenges it, and notes an alternative view based on that evidence.",
+    "It describes a scientific debate and explains why it was finally settled in favor of the original view."
+   ],
+   "answer": "C",
+   "explanation": "Sentence 1 gives the old assumption (rings as old as the planet). Sentence 2 introduces Cassini evidence (\"however\") that conflicts with it. Sentence 3 gives the newer view (rings may be young) that follows from that evidence.",
+   "trap": "D is tempting because the text mentions a debate, but nothing says the debate was settled, and certainly not in favor of the original view. The text ends with the <i>new</i> view."
+  },
+  {
+   "id": "A-rw1-07",
+   "module": "rw1",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Mara had rehearsed the speech for weeks: in the shower, on the bus, in the quiet minutes before sleep. <u>When she finally stood at the podium, the pages in her hand seemed to belong to someone else.</u> She set them down on the lectern and began, haltingly, to talk about her grandmother's garden instead.</p>",
+   "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": [
+    "It marks a shift from Mara's careful preparation to an unexpected moment of disconnection that leads her to change course.",
+    "It suggests that someone other than Mara wrote the speech she had rehearsed.",
+    "It reveals that Mara has accidentally brought another speaker's pages to the podium.",
+    "It describes how the audience reacted when Mara began her speech."
+   ],
+   "answer": "A",
+   "explanation": "The first sentence stresses weeks of preparation. The underlined sentence describes a sudden feeling that the familiar speech is strange to her (figurative: the pages \"seemed\" to belong to someone else). The final sentence shows the result: she abandons the speech and talks about something else.",
+   "trap": "B and C read the sentence literally. \"Seemed to belong to someone else\" describes how the pages felt to Mara, not who wrote them or whose they really were. Watch for the word \"seemed.\""
+  },
+  {
+   "id": "A-rw1-08",
+   "module": "rw1",
+   "skill": "Cross-Text Connections",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p><b>Text 1</b><br>Many transportation planners argue that widening congested highways offers only temporary relief. New lanes make driving more attractive, so people who once avoided the road at rush hour begin to use it, and within a few years traffic returns to its former level. Planners call this effect \"induced demand.\"</p><p><b>Text 2</b><br>Induced demand is real, but planner Rosa Okafor argues that its strength has been overstated. In regions where little new housing or business can be built near a highway, she finds, added lanes have produced lasting reductions in commute times, because there are few new drivers to fill the extra space.</p>",
+   "question": "Based on the texts, how would Okafor (Text 2) most likely respond to the planners' view described in Text 1?",
+   "choices": [
+    "By agreeing that induced demand exists but arguing that how strongly it erases the benefits of new lanes depends on local conditions",
+    "By arguing that highways should never be widened because commute times cannot be reduced",
+    "By rejecting the idea that new highway lanes ever attract additional drivers",
+    "By claiming that commute time is not a useful way to measure traffic"
+   ],
+   "answer": "A",
+   "explanation": "Okafor says induced demand \"is real\" (agreeing) but \"overstated,\" and that where little development can happen nearby, the benefits last. So her answer depends on local conditions.",
+   "trap": "C is too extreme: Text 2 explicitly says \"Induced demand is real.\" On cross-text questions, watch for choices that make the second author disagree more completely than the text says."
+  },
+  {
+   "id": "A-rw1-09",
+   "module": "rw1",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Honeybees share the location of food through a movement known as the waggle dance. A forager returning to the hive walks in a repeated figure-eight pattern. The angle of the straight, \"waggling\" part of the dance, measured from vertical, indicates the direction of the food relative to the sun, while the length of time the bee waggles signals how far away the food is.</p>",
+   "question": "Which choice best states the main idea of the text?",
+   "choices": [
+    "Forager bees dance in a figure-eight pattern to attract mates.",
+    "Honeybees can find food only when the sun is visible in the sky.",
+    "The longer a honeybee dances, the more food it has collected.",
+    "Honeybees use a dance whose features communicate both the direction and the distance of a food source."
+   ],
+   "answer": "D",
+   "explanation": "The whole text explains how the waggle dance tells other bees where food is: angle → direction, waggle time → distance. Choice D covers both parts.",
+   "trap": "C twists a detail: waggle time signals <i>distance</i> to the food, not the <i>amount</i> of food collected."
+  },
+  {
+   "id": "A-rw1-10",
+   "module": "rw1",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>In 1854, physician John Snow marked each cholera death in London's Soho district on a street map and noticed that the deaths clustered around a single public water pump on Broad Street. At the time, most doctors believed that cholera spread through \"bad air\" rising from filth. Snow's map, however, pointed to contaminated drinking water as the source, and after local officials removed the pump's handle, new cases in the neighborhood declined.</p>",
+   "question": "According to the text, what did Snow's map suggest?",
+   "choices": [
+    "That most doctors had already identified the Broad Street pump as dangerous",
+    "That removing pump handles would end cholera throughout London",
+    "That cholera in the neighborhood was spread by contaminated water rather than by bad air",
+    "That the air in Soho was more polluted than the air elsewhere in London"
+   ],
+   "answer": "C",
+   "explanation": "The text says the deaths clustered around one pump and that the map \"pointed to contaminated drinking water as the source,\" in contrast to the bad-air theory.",
+   "trap": "B goes too far. The text says cases declined <i>in the neighborhood</i> after one handle was removed; it never claims this would end cholera across London."
+  },
+  {
+   "id": "A-rw1-11",
+   "module": "rw1",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Ecologist Priya Raman hypothesizes that urban crows can recognize individual human faces and remember people who have threatened them. To test this idea, members of her team wore a distinctive rubber mask while briefly capturing, tagging, and releasing several crows on a university campus. In the following months, team members walked across the campus wearing either that same mask or a different, neutral mask.</p>",
+   "question": "Which finding, if true, would most directly support Raman's hypothesis?",
+   "choices": [
+    "Crows reacted to the neutral mask and the capture mask with the same level of alarm.",
+    "The crows that had been tagged were found to travel farther each day than untagged crows.",
+    "Crows scolded and swooped at people wearing the capture mask far more often than at people wearing the neutral mask, even months after the tagging.",
+    "Crows were more likely to approach people who were carrying food than people who were not."
+   ],
+   "answer": "C",
+   "explanation": "The hypothesis is about recognizing and remembering a threatening face. If crows react strongly to the specific face (mask) linked to capture, and not to a different one, months later, that directly supports it.",
+   "trap": "A is the opposite: equal alarm to both masks would suggest crows are <i>not</i> telling the faces apart. D is about crows and people, but it tests food, not memory of a threat."
+  },
+  {
+   "id": "A-rw1-12",
+   "module": "rw1",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<div class=\"caption\">Germination rate of stored bean seeds after five years</div><table><tr><th>Storage temperature (°C)</th><th>Seeds that germinated (%)</th></tr><tr><td>4</td><td>92</td></tr><tr><td>15</td><td>85</td></tr><tr><td>25</td><td>71</td></tr><tr><td>35</td><td>48</td></tr></table><p>A student researching seed banks claims that storing seeds at cooler temperatures helps them keep their ability to germinate.</p>",
+   "question": "Which choice most effectively uses data from the table to support the student's claim?",
+   "choices": [
+    "Seeds stored at 4°C had a germination rate of 92%, while seeds stored at 35°C had a germination rate of only 48%.",
+    "Seeds stored at 35°C had the highest germination rate of the four groups.",
+    "Seeds stored at 15°C and seeds stored at 25°C had germination rates within 15 percentage points of each other.",
+    "Seeds stored at 25°C had a germination rate of 71%."
+   ],
+   "answer": "A",
+   "explanation": "The claim is a comparison (cooler → better germination). Choice A compares the coolest and warmest groups and shows the cooler one did much better.",
+   "trap": "D is a true number from the table, but a single value cannot show that <i>cooler</i> is better. Claims about a trend need a comparison. B is simply false (35°C was lowest)."
+  },
+  {
+   "id": "A-rw1-13",
+   "module": "rw1",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<div class=\"caption\">Share of Country X's electricity from wind and solar power</div><table><tr><th>Year</th><th>Wind (%)</th><th>Solar (%)</th></tr><tr><td>2010</td><td>4</td><td>1</td></tr><tr><td>2015</td><td>9</td><td>3</td></tr><tr><td>2020</td><td>15</td><td>11</td></tr></table><p>An energy analyst notes that although wind power still supplied a larger share of Country X's electricity than solar power did in 2020, solar power was catching up with wind.</p>",
+   "question": "Which choice most effectively uses data from the table to support the analyst's claim that solar power was catching up?",
+   "choices": [
+    "Wind's share was larger than solar's share in every year shown.",
+    "Solar's share in 2010 was 1 percent.",
+    "Wind's share nearly quadrupled from 2010 to 2020.",
+    "From 2015 to 2020, solar's share rose by 8 percentage points, while wind's share rose by 6 percentage points."
+   ],
+   "answer": "D",
+   "explanation": "\"Catching up\" means the gap is closing, so solar must be growing faster than wind. From 2015 to 2020 solar grew 11 − 3 = 8 points and wind grew 15 − 9 = 6 points, so the gap shrank from 6 to 4 points.",
+   "trap": "A is true, but it supports the <i>first</i> part of the claim (wind is still larger), not the part the question asks about (catching up)."
+  },
+  {
+   "id": "A-rw1-14",
+   "module": "rw1",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Archaeologists excavating a 3,000-year-old coastal settlement found bones from deep-water fish species in the settlement's trash pits. Catching such fish would have required boats capable of traveling well offshore. No remains of boats have been found at the site, but wooden objects rarely survive in the region's acidic soil. Therefore, the absence of boat remains at the site ______</p>",
+   "question": "Which choice most logically completes the text?",
+   "choices": [
+    "suggests that the fish bones were dated incorrectly.",
+    "proves that the inhabitants obtained the fish by trading with other groups.",
+    "does not by itself show that the settlement's inhabitants lacked seagoing boats.",
+    "indicates that the settlement was occupied for only a short time."
+   ],
+   "answer": "C",
+   "explanation": "The text gives a reason boats might be missing even if they existed: wood rarely survives in acidic soil. So the missing boats are not strong evidence that there were no boats.",
+   "trap": "B is a possible idea, but \"proves\" is far too strong, and the text points toward a different explanation (poor preservation). Inference answers must follow from the text, not just be possible."
+  },
+  {
+   "id": "A-rw1-15",
+   "module": "rw1",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>In a study of 600 households, economists found that families who received a monthly text message reminding them of their savings goal saved, on average, 6 percent more over a year than families who received no reminders. Families who received the same reminder every week, however, saved no more than families who received it monthly. These results suggest that ______</p>",
+   "question": "Which choice most logically completes the text?",
+   "choices": [
+    "weekly reminders cause families to save less than they would with no reminders at all.",
+    "families who set savings goals save more than families who do not set any goals.",
+    "text-message reminders are more effective than reminders sent by mail.",
+    "reminders can increase saving, but sending them more often than once a month may provide no additional benefit."
+   ],
+   "answer": "D",
+   "explanation": "Monthly reminders beat no reminders (so reminders help), and weekly = monthly (so more frequent reminders add nothing). Choice D states exactly both findings.",
+   "trap": "A misreads the comparison: weekly reminders matched monthly ones, which were 6% <i>better</i> than none. B and C bring in comparisons the study never made (no-goal families, mailed reminders)."
+  },
+  {
+   "id": "A-rw1-16",
+   "module": "rw1",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>The museum's new glass wing opened to the public in March ______ within a month, it had welcomed more than forty thousand visitors.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "March,",
+    "March;",
+    "March",
+    "March, which"
+   ],
+   "answer": "B",
+   "explanation": "Quick method: test each side of the blank. \"The museum's new glass wing opened to the public in March\" is a complete sentence, and \"within a month, it had welcomed more than forty thousand visitors\" is also complete. Two complete sentences can be joined by a semicolon (or a period), but not by a comma alone.",
+   "trap": "A creates a <b>comma splice</b> (two complete sentences joined only by a comma). C is a <b>run-on</b> with no punctuation. D makes the second part ungrammatical (\"which within a month, it had…\")."
+  },
+  {
+   "id": "A-rw1-17",
+   "module": "rw1",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The expedition's guide insisted that each hiker carry only three essential ______ a compass, a coil of rope, and a hand-drawn map of the trail.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "items so",
+    "items:",
+    "items, and",
+    "items;"
+   ],
+   "answer": "B",
+   "explanation": "The part before the blank is a complete sentence, and what follows is a list that explains \"three essential items.\" A colon is the right mark to introduce a list or explanation after a complete sentence.",
+   "trap": "D is tempting, but a semicolon needs a <b>complete sentence on both sides</b>. \"A compass, a coil of rope, and a hand-drawn map of the trail\" has no verb, so it is not a sentence. Test the semicolon by checking both sides."
+  },
+  {
+   "id": "A-rw1-18",
+   "module": "rw1",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The first prototype of the water filter was too heavy for hikers to carry ______ the engineers later cut its weight in half by replacing the steel housing with a plastic one.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "carry; however,",
+    "carry however",
+    "carry, however,",
+    "carry, however"
+   ],
+   "answer": "A",
+   "explanation": "Both sides are complete sentences, and \"however\" belongs to the second one (it shows the contrast). Put a semicolon (or period) before \"however\" and a comma after it.",
+   "trap": "C is the classic trap: \"however\" is not a conjunction like \"but,\" so commas around it still leave a <b>comma splice</b>. If you could replace the mark with a period, a comma is not enough."
+  },
+  {
+   "id": "A-rw1-19",
+   "module": "rw1",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>The city's oldest surviving building—a stone grain mill constructed in 1790 ______ now houses a small museum of local history.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "1790—",
+    "1790,",
+    "1790",
+    "1790;"
+   ],
+   "answer": "A",
+   "explanation": "The phrase \"a stone grain mill constructed in 1790\" is extra information inserted into the sentence. It opens with a dash, so it must close with a dash. Remove it and the sentence still works: \"The city's oldest surviving building now houses a small museum.\"",
+   "trap": "B is tempting because commas often set off extra information, but punctuation around an interrupter must <b>match</b>: dash with dash, comma with comma."
+  },
+  {
+   "id": "A-rw1-20",
+   "module": "rw1",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>The collection of letters written by the poet's younger sister ______ new insight into the family's daily life in the 1890s.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "are offering",
+    "offer",
+    "offers",
+    "have offered"
+   ],
+   "answer": "C",
+   "explanation": "Find the real subject: cross out the phrase \"of letters written by the poet's younger sister.\" What's left is \"The collection ___ new insight.\" Pronoun trick: collection = <i>it</i>, and you would say \"it offers,\" so the singular verb is correct.",
+   "trap": "A, B and D are plural verbs. They sound right because the nearest nouns (\"letters\") are plural, but the verb must agree with the subject, \"collection,\" not with words inside the phrase in between."
+  },
+  {
+   "id": "A-rw1-21",
+   "module": "rw1",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>In 1928, bacteriologist Alexander Fleming, returning to his laboratory after a summer holiday, ______ that a mold growing in one of his culture dishes had killed the bacteria around it.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "noticing",
+    "noticed",
+    "having noticed",
+    "to notice"
+   ],
+   "answer": "B",
+   "explanation": "Strip the sentence down: \"Fleming, [returning to his laboratory after a summer holiday], ___ that a mold…\" The sentence has a subject (Fleming) but no main verb yet. Only \"noticed\" is a complete, finite verb.",
+   "trap": "A (\"noticing\") is the trap. An -ing word cannot be the main verb on its own. The sentence already has one -ing modifier (\"returning\"), and adding another leaves it with no main verb, so it is a fragment."
+  },
+  {
+   "id": "A-rw1-22",
+   "module": "rw1",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Among the artifacts recovered from the seventeenth-century shipwreck ______ a bronze astrolabe and a set of hand-drawn navigational charts.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "has been",
+    "were",
+    "was",
+    "is"
+   ],
+   "answer": "B",
+   "explanation": "This sentence is inverted: the subject comes after the verb. Flip it: \"A bronze astrolabe and a set of hand-drawn navigational charts ___ among the artifacts.\" Two things joined by \"and\" form a plural subject (they), so use \"were.\" The past tense fits the recovery of the artifacts.",
+   "trap": "C (\"was\") sounds natural because \"shipwreck\" and \"a bronze astrolabe\" are singular and close to the blank. But \"shipwreck\" is inside a phrase, and the full subject is compound: astrolabe <i>and</i> charts."
+  },
+  {
+   "id": "A-rw1-23",
+   "module": "rw1",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Octopuses can change the color of their skin in a fraction of a second. ______ they can change its texture, raising small bumps and ridges that let them blend in with rocks or coral.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "However,",
+    "For instance,",
+    "As a result,",
+    "In addition,"
+   ],
+   "answer": "D",
+   "explanation": "The second sentence adds a second camouflage ability (texture) to the first (color). \"In addition\" signals an added, similar point.",
+   "trap": "C (\"As a result\") suggests that changing color <i>causes</i> the texture change. The text presents two separate abilities, not cause and effect."
+  },
+  {
+   "id": "A-rw1-24",
+   "module": "rw1",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Early critics dismissed the painter's quick, visible brushstrokes as a sign of carelessness, claiming the canvases looked unfinished. ______ the same loose technique was later celebrated as one of the defining features of Impressionism, praised for capturing the shifting effects of light.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "However,",
+    "Similarly,",
+    "Thus,",
+    "In other words,"
+   ],
+   "answer": "A",
+   "explanation": "The first sentence gives a negative view of the technique; the second gives a later positive view. Opposing ideas need a contrast transition: \"However.\"",
+   "trap": "C (\"Thus\") would mean the praise followed logically <i>because</i> critics called the work careless, which makes no sense."
+  },
+  {
+   "id": "A-rw1-25",
+   "module": "rw1",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>The agronomists expected that the new slow-release fertilizer would raise wheat yields, since it had performed well in greenhouse trials. ______ yields in the treated fields were nearly identical to those in the untreated fields, leading the team to suspect that local soil conditions had limited the fertilizer's effect.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Moreover,",
+    "Indeed,",
+    "Accordingly,",
+    "Instead,"
+   ],
+   "answer": "D",
+   "explanation": "The researchers expected higher yields; the results showed no difference. A result that replaces what was expected calls for \"Instead.\"",
+   "trap": "B (\"Indeed\") and C (\"Accordingly\") signal confirmation or a result that follows from the expectation, but the results <i>contradicted</i> the expectation."
+  },
+  {
+   "id": "A-rw1-26",
+   "module": "rw1",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul><li>The Great Barrier Reef is the world's largest coral reef system.</li><li>It stretches about 2,300 kilometers along the coast of northeastern Australia.</li><li>The Mesoamerican Barrier Reef is the largest reef system in the Western Hemisphere.</li><li>It stretches about 1,000 kilometers along the coasts of Mexico, Belize, Guatemala, and Honduras.</li><li>Both reef systems are home to hundreds of species of fish.</li></ul>",
+   "question": "The student wants to emphasize a difference in length between the two reef systems. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The Great Barrier Reef is the world's largest coral reef system, located off northeastern Australia.",
+    "The Mesoamerican Barrier Reef stretches along the coasts of four countries: Mexico, Belize, Guatemala, and Honduras.",
+    "Both the Great Barrier Reef and the Mesoamerican Barrier Reef are home to hundreds of species of fish.",
+    "At about 2,300 kilometers, the Great Barrier Reef is more than twice as long as the roughly 1,000-kilometer Mesoamerican Barrier Reef."
+   ],
+   "answer": "D",
+   "explanation": "The goal is a <i>difference</i> in <i>length</i>. Only D gives both lengths and compares them.",
+   "trap": "C is about a similarity, not a difference. A and B each mention only one reef. On these questions, read the goal first and check each choice against every word of it."
+  },
+  {
+   "id": "A-rw1-27",
+   "module": "rw1",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul><li>Marie Tharp (1920–2006) was an American geologist and mapmaker.</li><li>In the 1950s, she used sonar depth readings to draw detailed maps of the Atlantic Ocean floor.</li><li>Her maps revealed a deep rift valley running along the center of the Mid-Atlantic Ridge, an underwater mountain range.</li><li>The rift valley provided important evidence for the then-controversial theory of continental drift.</li></ul>",
+   "question": "The student wants to present Tharp's discovery and its significance to an audience unfamiliar with Tharp. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "Marie Tharp, an American geologist and mapmaker who lived from 1920 to 2006, used sonar depth readings in her work.",
+    "American geologist Marie Tharp, mapping the Atlantic Ocean floor in the 1950s, discovered a rift valley along the Mid-Atlantic Ridge—a finding that provided key evidence for the theory of continental drift.",
+    "Tharp's maps revealed a deep rift valley running along the center of the Mid-Atlantic Ridge.",
+    "In the 1950s, the theory of continental drift was controversial, but evidence from the Atlantic Ocean floor later supported it."
+   ],
+   "answer": "B",
+   "explanation": "The goal has three parts: introduce Tharp (audience is unfamiliar), state her discovery, and give its significance. B does all three.",
+   "trap": "C states the discovery but uses only her last name without introducing her and leaves out why it mattered. A introduces her but never says what she discovered."
+  },
+  {
+   "id": "A-rw2e-01",
+   "module": "rw2e",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>The chef's new menu is deliberately ______: instead of offering dozens of dishes, it lists just five, each made with ingredients from farms near the restaurant.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "expensive",
+    "extensive",
+    "limited",
+    "foreign"
+   ],
+   "answer": "C",
+   "explanation": "The colon explains the blank: only five dishes instead of dozens. A menu with few options is <i>limited</i>.",
+   "trap": "<i>Extensive</i> (B) means large in range, which is the opposite. It may catch your eye because \"dozens of dishes\" appears in the sentence, but that is what the menu does <i>not</i> offer."
+  },
+  {
+   "id": "A-rw2e-02",
+   "module": "rw2e",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Because the mountain trail had been poorly maintained for years, fallen trees and loose rocks made the final climb ______, even for experienced hikers.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "hazardous",
+    "scenic",
+    "familiar",
+    "effortless"
+   ],
+   "answer": "A",
+   "explanation": "Fallen trees and loose rocks are dangers, and \"even for experienced hikers\" stresses the difficulty. <i>Hazardous</i> means dangerous.",
+   "trap": "<i>Familiar</i> (C) connects to \"experienced hikers,\" but nothing about fallen trees or loose rocks suggests the trail was familiar. The clue is the danger, not the hikers' experience."
+  },
+  {
+   "id": "A-rw2e-03",
+   "module": "rw2e",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Rather than ______ the results of the citywide survey, the council posted every individual response online so that residents could read the answers for themselves.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "collect",
+    "share",
+    "conceal",
+    "praise"
+   ],
+   "answer": "C",
+   "explanation": "\"Rather than\" sets up a contrast with posting everything online for residents to read. The opposite of making results public is to <i>conceal</i> (hide) them.",
+   "trap": "B (\"share\") is what the council actually did, so it cannot be the thing they did \"rather than.\" Watch for contrast words that flip the meaning."
+  },
+  {
+   "id": "A-rw2e-04",
+   "module": "rw2e",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Marine biologist Keoni Akana was ______ when, after six years of searching with underwater microphones, he finally recorded the song of a rarely heard whale species off the coast of Hawaiʻi.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "offended",
+    "elated",
+    "puzzled",
+    "bored"
+   ],
+   "answer": "B",
+   "explanation": "Finally succeeding after six years of searching would make someone extremely happy: <i>elated</i>.",
+   "trap": "<i>Puzzled</i> (C) means confused, but nothing in the text suggests the recording was confusing; it was the goal he had been working toward."
+  },
+  {
+   "id": "A-rw2e-05",
+   "module": "rw2e",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The documentary ______ the long-held belief that the valley's nineteenth-century farmers were cut off from distant markets, presenting ledgers and shipping records showing that their grain regularly reached cities hundreds of miles away.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "simplifies",
+    "challenges",
+    "supports",
+    "ignores"
+   ],
+   "answer": "B",
+   "explanation": "The records show the farmers' grain reached distant cities, which contradicts the belief that they were cut off. Presenting evidence against a belief <i>challenges</i> it.",
+   "trap": "C (\"supports\") is the opposite: the evidence works against the belief, not for it. D (\"ignores\") does not fit, because the documentary deals directly with the belief."
+  },
+  {
+   "id": "A-rw2e-06",
+   "module": "rw2e",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Many people picture deserts as nearly lifeless, but the Sonoran Desert of the southwestern United States and northwestern Mexico is one of the most biologically rich deserts on Earth. It supports roughly 2,000 species of plants, from the towering saguaro cactus to tiny wildflowers that bloom only after rain, as well as hundreds of species of birds, reptiles, and mammals.</p>",
+   "question": "Which choice best states the main purpose of the text?",
+   "choices": [
+    "To argue that the Sonoran Desert needs stronger environmental protection",
+    "To explain how the saguaro cactus survives long periods without rain",
+    "To challenge a common assumption about deserts by describing the variety of life in one desert",
+    "To compare the rainfall of the Sonoran Desert with that of other deserts"
+   ],
+   "answer": "C",
+   "explanation": "The text opens with a common belief (deserts are lifeless) and then uses the Sonoran Desert's many species to show that belief is not always true.",
+   "trap": "A sounds like something a text about a desert might do, but the passage never argues for protection. Purpose answers must match what the text actually does."
+  },
+  {
+   "id": "A-rw2e-07",
+   "module": "rw2e",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The town's first public library opened in 1897 with just 300 books shelved in a single room above the post office. <u>Within a decade, its collection had grown to more than 5,000 volumes, many of them donated by local families.</u> That growth led the town to build a larger brick library in 1910, a building that still serves readers today.</p>",
+   "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": [
+    "It introduces the main topic of the text, the founding of the library.",
+    "It explains why the library was first located above the post office.",
+    "It presents a problem that the town was never able to solve.",
+    "It describes a change that explains why a new building was later needed."
+   ],
+   "answer": "D",
+   "explanation": "The underlined sentence shows the collection growing from 300 to more than 5,000 books, and the next sentence says \"That growth led the town to build a larger brick library.\"",
+   "trap": "A is tempting because the library is the topic, but the founding is introduced in the <i>first</i> sentence, not the underlined one."
+  },
+  {
+   "id": "A-rw2e-08",
+   "module": "rw2e",
+   "skill": "Cross-Text Connections",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p><b>Text 1</b><br>Several studies have found that students who eat breakfast earn higher scores on morning tests than students who skip it. Based on these findings, some nutrition researchers argue that eating breakfast directly improves students' concentration and academic performance.</p><p><b>Text 2</b><br>Researcher Daniel Osei points out that in many of these studies, the students who ate breakfast also tended to sleep more and to come from households with more financial resources. When Osei's team accounted for those factors, the difference in test scores between the two groups largely disappeared.</p>",
+   "question": "Based on the texts, how would Osei (Text 2) most likely respond to the argument of the researchers in Text 1?",
+   "choices": [
+    "By pointing out that other differences between the groups of students may explain the higher test scores",
+    "By arguing that morning test scores are not a reliable measure of learning",
+    "By agreeing that breakfast is the main reason some students score higher",
+    "By recommending that students skip breakfast to improve their concentration"
+   ],
+   "answer": "A",
+   "explanation": "Osei notes that breakfast-eaters also slept more and had more resources, and that the score gap mostly vanished once those factors were considered. So other factors, not breakfast itself, may explain the difference.",
+   "trap": "C is the view of Text 1, which Osei questions. B sounds critical, but Osei never doubts the tests themselves; he questions what caused the score difference."
+  },
+  {
+   "id": "A-rw2e-09",
+   "module": "rw2e",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>The Inca Empire, which stretched along western South America in the 1400s and early 1500s, was connected by a road network estimated at tens of thousands of kilometers. Because the Inca used no wheeled vehicles or horses, the roads were built for people on foot and for llamas carrying goods. Relay runners stationed along the roads passed messages from one to the next, allowing news to cross the empire quickly.</p>",
+   "question": "Which choice best states the main idea of the text?",
+   "choices": [
+    "The Inca Empire was the largest empire in world history.",
+    "Relay runners were the only people allowed to use Inca roads.",
+    "The Inca roads were designed mainly for horses and carts.",
+    "The Inca built an extensive road system, suited to travel on foot, that moved goods and information across their empire."
+   ],
+   "answer": "D",
+   "explanation": "Every sentence describes the road network: its size, who and what traveled on it, and how messages moved along it. Choice D sums all of this up.",
+   "trap": "C contradicts the text, which says the Inca used no horses or wheeled vehicles. B takes a detail (runners) and adds \"only,\" which the text never says."
+  },
+  {
+   "id": "A-rw2e-10",
+   "module": "rw2e",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Every summer, Jonah's grandfather sanded and repainted the small wooden rowboat in the backyard, though it had not touched the water in years. When Jonah finally asked why he bothered, his grandfather only shrugged. \"Some things,\" he said, brushing a stripe of blue along the hull, \"you keep ready, whether or not you ever use them again.\"</p>",
+   "question": "Based on the text, what does the grandfather suggest about the rowboat?",
+   "choices": [
+    "He wants Jonah to take it out on the water that summer.",
+    "He values keeping it in good condition even if it may never be used again.",
+    "He regrets having spent money on it many years ago.",
+    "He is preparing it so that he can sell it to a neighbor."
+   ],
+   "answer": "B",
+   "explanation": "His words—\"you keep ready, whether or not you ever use them again\"—show that he cares for the boat for its own sake, not for a specific use.",
+   "trap": "A is tempting because the boat is being prepared, but the grandfather says nothing about anyone using it; he says it may never be used."
+  },
+  {
+   "id": "A-rw2e-11",
+   "module": "rw2e",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Sociologist Elena Vasquez claims that community gardens do more than provide fresh food: they also strengthen social ties among the neighbors who take part in them.</p>",
+   "question": "Which finding, if true, would most directly support Vasquez's claim?",
+   "choices": [
+    "Community gardeners spent more on seeds each year than people who gardened alone at home.",
+    "Most community gardens in the study were located on land owned by city governments.",
+    "Residents who worked in a community garden knew, on average, three times as many neighbors by name as residents who did not.",
+    "A typical community garden produced about 400 kilograms of vegetables per growing season."
+   ],
+   "answer": "C",
+   "explanation": "The claim to support is about <i>social ties</i>. Knowing many more neighbors by name is direct evidence of stronger connections among participants.",
+   "trap": "D is about food production, which is the part of the claim Vasquez treats as already accepted (\"do more than provide fresh food\"). It does not support the social-ties claim."
+  },
+  {
+   "id": "A-rw2e-12",
+   "module": "rw2e",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<div class=\"caption\">Visitors to Pine Ridge National Park by season, 2023</div><table><tr><th>Season</th><th>Visitors</th></tr><tr><td>Spring</td><td>120,000</td></tr><tr><td>Summer</td><td>310,000</td></tr><tr><td>Fall</td><td>150,000</td></tr><tr><td>Winter</td><td>40,000</td></tr></table><p>A park ranger states that summer is by far the busiest season at Pine Ridge National Park.</p>",
+   "question": "Which choice most effectively uses data from the table to support the ranger's statement?",
+   "choices": [
+    "The park had 120,000 visitors in spring.",
+    "The park had 310,000 visitors in summer, more than twice as many as in any other season.",
+    "The park had fewer visitors in winter than in any other season.",
+    "The park had 150,000 visitors in fall, more than it had in spring."
+   ],
+   "answer": "B",
+   "explanation": "To show summer is \"by far the busiest,\" compare summer with the other seasons. 310,000 is more than twice the next-highest number (150,000).",
+   "trap": "D is a true comparison from the table, but it is about fall and spring, not summer. C is also true but describes the <i>least</i> busy season."
+  },
+  {
+   "id": "A-rw2e-13",
+   "module": "rw2e",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<div class=\"caption\">Students' preferred reading format, by grade</div><table><tr><th>Grade</th><th>Print (%)</th><th>Digital (%)</th></tr><tr><td>6</td><td>70</td><td>30</td></tr><tr><td>9</td><td>55</td><td>45</td></tr><tr><td>12</td><td>42</td><td>58</td></tr></table><p>A school librarian surveyed students about whether they prefer to read books in print or in digital form. She concluded that older students were more likely than younger students to prefer digital books.</p>",
+   "question": "Which choice most effectively uses data from the table to support the librarian's conclusion?",
+   "choices": [
+    "In every grade surveyed, more than half of students preferred digital books.",
+    "In grade 9, 45% of students preferred digital books.",
+    "The share of students preferring digital books rose from 30% in grade 6 to 58% in grade 12.",
+    "In grade 6, 70% of students preferred print books."
+   ],
+   "answer": "C",
+   "explanation": "The conclusion compares older and younger students, so you need data from more than one grade. C shows the digital share increasing with grade.",
+   "trap": "B and D each give one grade only, which cannot show a difference between older and younger students. A is false (grades 6 and 9 were under half)."
+  },
+  {
+   "id": "A-rw2e-14",
+   "module": "rw2e",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Sea otters eat large numbers of sea urchins, and sea urchins feed on kelp, the large seaweed that forms underwater forests along the Pacific coast. When hunting wiped out sea otters from parts of that coast in the 1800s, sea urchin populations in those areas grew rapidly. This suggests that in those areas, the kelp forests most likely ______</p>",
+   "question": "Which choice most logically completes the text?",
+   "choices": [
+    "were unaffected, because urchins eat only small amounts of kelp.",
+    "attracted new otters from other regions.",
+    "grew larger, because the otters no longer disturbed the kelp.",
+    "shrank, because the growing numbers of urchins ate more of the kelp."
+   ],
+   "answer": "D",
+   "explanation": "Follow the chain: fewer otters → more urchins → more kelp eaten → less kelp.",
+   "trap": "C reverses the chain. The text says otters eat urchins, not that otters harm kelp. A contradicts the logic of the text (urchins \"feed on kelp\")."
+  },
+  {
+   "id": "A-rw2e-15",
+   "module": "rw2e",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>To reduce nighttime traffic accidents, a town installed brighter streetlights along Main Street. In the year after the new lights went up, nighttime accidents on Main Street fell by 30 percent. However, nighttime accidents also fell by about 30 percent on nearby streets where the lighting was not changed. This suggests that ______</p>",
+   "question": "Which choice most logically completes the text?",
+   "choices": [
+    "the town should install brighter streetlights on all nearby streets.",
+    "the brighter streetlights may not have been the main reason for the drop in accidents on Main Street.",
+    "the brighter streetlights reduced accidents on every street in town.",
+    "most traffic accidents in the town happen during the day."
+   ],
+   "answer": "B",
+   "explanation": "Accidents fell by the same amount on streets <i>without</i> new lights, so something other than the lights probably caused most of the decline.",
+   "trap": "A sounds like a sensible policy, but the evidence actually suggests the lights may not have mattered much. C is impossible: the lights were not installed on the other streets."
+  },
+  {
+   "id": "A-rw2e-16",
+   "module": "rw2e",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Our design team finished the bridge model two days ahead of ______ the city asked us to present it at the annual planning meeting.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "schedule, so",
+    "schedule so,",
+    "schedule, then",
+    "schedule the"
+   ],
+   "answer": "A",
+   "explanation": "Both sides are complete sentences. One correct way to join them is a comma followed by a coordinating conjunction (for, and, nor, but, or, yet, so). \"schedule, so the city asked…\" does exactly that.",
+   "trap": "C looks fine, but \"then\" is not a coordinating conjunction, so a comma before it still creates a <b>comma splice</b>. D has no punctuation at all: a run-on."
+  },
+  {
+   "id": "A-rw2e-17",
+   "module": "rw2e",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Mount Kilimanjaro is the tallest mountain in ______ rises nearly 5,900 meters above sea level.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "Africa. It",
+    "Africa, it",
+    "Africa it",
+    "Africa and it"
+   ],
+   "answer": "A",
+   "explanation": "\"Mount Kilimanjaro is the tallest mountain in Africa\" and \"It rises nearly 5,900 meters above sea level\" are both complete sentences, so a period between them works.",
+   "trap": "B is a <b>comma splice</b>, the most common trap in this question type. D needs a comma before \"and\" to join two complete sentences."
+  },
+  {
+   "id": "A-rw2e-18",
+   "module": "rw2e",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Astronomers at the observatory announced ______ they had detected a faint radio signal from a galaxy more than ten billion light-years away.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "that",
+    ": that",
+    "that,",
+    ", that"
+   ],
+   "answer": "A",
+   "explanation": "\"Announced that they had detected…\" is one continuous idea: the verb \"announced\" and what was announced. Do not put punctuation between a verb and its object.",
+   "trap": "D adds an unnecessary comma that separates \"announced\" from what was announced. When no rule calls for a punctuation mark, the answer with no punctuation is often correct."
+  },
+  {
+   "id": "A-rw2e-19",
+   "module": "rw2e",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>After months of difficult negotiations between the company and the two ______ the factory's workers finally approved a new three-year contract.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "unions:",
+    "unions;",
+    "unions.",
+    "unions,"
+   ],
+   "answer": "D",
+   "explanation": "\"After months of difficult negotiations between the company and the two unions\" is an introductory phrase, not a complete sentence. An introductory phrase is followed by a comma.",
+   "trap": "A, B and C all need a complete sentence before the mark, and the opening phrase has no subject and verb of its own. Test the left side first: if it cannot stand alone, a semicolon, colon or period is out."
+  },
+  {
+   "id": "A-rw2e-20",
+   "module": "rw2e",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>The results of the clinical trial ______ that the new vaccine produces a strong immune response in adults over sixty.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "show",
+    "shows",
+    "is showing",
+    "has shown"
+   ],
+   "answer": "A",
+   "explanation": "Cross out \"of the clinical trial.\" The subject is \"results\" (plural). Pronoun trick: results = <i>they</i>, and \"they show\" is correct.",
+   "trap": "B (\"shows\") agrees with \"trial,\" the singular noun right before the verb, but \"trial\" is inside the prepositional phrase and is not the subject."
+  },
+  {
+   "id": "A-rw2e-21",
+   "module": "rw2e",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Built of granite blocks in the 1880s, the lighthouse on Gull Point ______ ships safely past the rocky shoreline for more than a century.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "guiding",
+    "to guide",
+    "having guided",
+    "guided"
+   ],
+   "answer": "D",
+   "explanation": "The sentence needs a main verb for the subject \"the lighthouse.\" \"Built of granite blocks in the 1880s\" is only a describing phrase. \"Guided\" is a complete past-tense verb.",
+   "trap": "A (\"guiding\") is an -ing form, which cannot be the main verb by itself. \"The lighthouse guiding ships…\" leaves the sentence unfinished (a fragment)."
+  },
+  {
+   "id": "A-rw2e-22",
+   "module": "rw2e",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Next spring, when the new suspension bridge opens, commuters ______ the river in about five minutes instead of the twenty minutes the ferry now takes.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "had crossed",
+    "will cross",
+    "crossed",
+    "have crossed"
+   ],
+   "answer": "B",
+   "explanation": "\"Next spring\" places the action in the future, so the verb must be future tense: \"will cross.\"",
+   "trap": "A, C and D are all past or present-perfect forms. Look for time clues such as \"next spring,\" \"in 1910,\" or \"since then\" to pick the tense."
+  },
+  {
+   "id": "A-rw2e-23",
+   "module": "rw2e",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>Many of the earliest automobiles were expensive to buy and frequently broke down. ______ few families in the early 1900s could afford to own one.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "In contrast,",
+    "Consequently,",
+    "Nevertheless,",
+    "Similarly,"
+   ],
+   "answer": "B",
+   "explanation": "High prices are a cause; few families owning cars is the effect. \"Consequently\" signals a result.",
+   "trap": "C (\"Nevertheless\") would mean families owned cars <i>in spite of</i> the expense, but the sentence says few could afford them, which is the expected result."
+  },
+  {
+   "id": "A-rw2e-24",
+   "module": "rw2e",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The platypus is a mammal: it has fur, is warm-blooded, and feeds its young with milk. ______ unlike nearly all other mammals, it lays eggs.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "For example,",
+    "Therefore,",
+    "However,",
+    "Likewise,"
+   ],
+   "answer": "C",
+   "explanation": "The first sentence lists typical mammal traits; the second gives a surprising, untypical trait. A contrast transition (\"However\") fits.",
+   "trap": "A (\"For example\") would present egg-laying as an example of typical mammal traits, but the sentence says it is <i>unlike</i> other mammals."
+  },
+  {
+   "id": "A-rw2e-25",
+   "module": "rw2e",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>In the first stage of the study, the botanists measured how much water each seedling absorbed through its roots over a week. ______ they measured how quickly that water evaporated from the seedlings' leaves.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Next,",
+    "For example,",
+    "Instead,",
+    "Nonetheless,"
+   ],
+   "answer": "A",
+   "explanation": "The text describes steps of a study in order (\"In the first stage…\"). \"Next\" introduces the following step.",
+   "trap": "C (\"Instead\") would mean the second measurement replaced the first, but the study did both, one after the other."
+  },
+  {
+   "id": "A-rw2e-26",
+   "module": "rw2e",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul><li>The Danube is Europe's second-longest river, at about 2,850 kilometers.</li><li>It begins in Germany's Black Forest and empties into the Black Sea.</li><li>It flows through or along the borders of ten countries, more than any other river in the world.</li><li>Four national capitals lie on its banks, including Vienna and Budapest.</li></ul>",
+   "question": "The student wants to emphasize how many countries the Danube flows through or along. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "Four national capitals, including Vienna and Budapest, lie on the banks of the Danube.",
+    "At about 2,850 kilometers, the Danube is Europe's second-longest river.",
+    "The Danube flows through or along the borders of ten countries, more than any other river in the world.",
+    "The Danube begins in Germany's Black Forest and empties into the Black Sea."
+   ],
+   "answer": "C",
+   "explanation": "The goal is the number of countries. Only C mentions it (ten, more than any other river).",
+   "trap": "A gives a number (four capitals), which can feel related, but capitals are cities, not countries."
+  },
+  {
+   "id": "A-rw2e-27",
+   "module": "rw2e",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul><li>The Rosetta Stone was found in Egypt in 1799.</li><li>It is carved with the same official decree written three times: in Egyptian hieroglyphs, in Demotic script, and in ancient Greek.</li><li>Scholars of the time could read ancient Greek but not hieroglyphs.</li><li>In 1822, Jean-François Champollion announced that he had deciphered hieroglyphs, using the Greek text as a guide.</li></ul>",
+   "question": "The student wants to explain why the Rosetta Stone was useful for deciphering hieroglyphs. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The Rosetta Stone, found in Egypt in 1799, is carved with three scripts: hieroglyphs, Demotic, and ancient Greek.",
+    "In 1822, Jean-François Champollion announced that he had deciphered Egyptian hieroglyphs.",
+    "Scholars in the early 1800s could read ancient Greek.",
+    "Because the Rosetta Stone repeats the same decree in readable ancient Greek and in hieroglyphs, scholars such as Champollion could use the Greek version as a guide to the hieroglyphs."
+   ],
+   "answer": "D",
+   "explanation": "The goal asks <i>why</i> the stone was useful. D explains the reason: the same text in a known language (Greek) and an unknown one (hieroglyphs).",
+   "trap": "A describes the three scripts but never explains why that mattered. A \"why\" goal needs a cause-and-effect sentence."
+  },
+  {
+   "id": "A-rw2h-01",
+   "module": "rw2h",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Although the composer's late string quartets were at first dismissed as ______, later listeners came to hear their abrupt shifts in key and tempo as deliberate and carefully planned.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "erratic",
+    "conventional",
+    "melodious",
+    "meticulous"
+   ],
+   "answer": "A",
+   "explanation": "\"Although\" sets up a contrast with \"deliberate and carefully planned.\" The early, dismissive view must be the opposite: <i>erratic</i> (unpredictable, without a clear plan).",
+   "trap": "<i>Meticulous</i> (D) means carefully planned, which is the <i>later</i> view, not the early one being contrasted with it."
+  },
+  {
+   "id": "A-rw2h-02",
+   "module": "rw2h",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Economist Ji-woo Han cautions that the city's recent drop in unemployment, though encouraging, may prove ______: much of it reflects temporary hiring for the holiday shopping season, and similar drops in previous years disappeared by spring.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "structural",
+    "deliberate",
+    "transient",
+    "unprecedented"
+   ],
+   "answer": "C",
+   "explanation": "The evidence after the colon (temporary hiring, earlier drops that \"disappeared by spring\") shows the improvement may not last. <i>Transient</i> means short-lived.",
+   "trap": "<i>Unprecedented</i> (D) means never having happened before, but the text says similar drops happened in previous years. <i>Structural</i> (A) would mean a deep, lasting change, the opposite of Han's caution."
+  },
+  {
+   "id": "A-rw2h-03",
+   "module": "rw2h",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>The diplomat's memoir is notably ______ about her own role in the treaty negotiations: she credits nearly every breakthrough to her colleagues and mentions her own contributions only briefly and in passing.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "exhaustive",
+    "boastful",
+    "inaccurate",
+    "reticent"
+   ],
+   "answer": "D",
+   "explanation": "Giving others the credit and mentioning herself \"only briefly\" shows she holds back from talking about herself: <i>reticent</i> means reluctant to reveal or say much.",
+   "trap": "<i>Exhaustive</i> (A) means extremely thorough, the opposite of \"only briefly.\" <i>Inaccurate</i> (C) adds a judgment the text never makes."
+  },
+  {
+   "id": "A-rw2h-04",
+   "module": "rw2h",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>In her study of nineteenth-century novels, critic Nadia Rahman argues that the authors' frequent descriptions of the weather are not mere decoration. Rather, the descriptions ______ the characters' inner lives: storms gather just as quarrels reach their peak, and the skies clear when characters are reconciled.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "obscure",
+    "mirror",
+    "contradict",
+    "dictate"
+   ],
+   "answer": "B",
+   "explanation": "The examples show weather matching the characters' emotions (storms with quarrels, clear skies with reconciliation). To <i>mirror</i> is to reflect or correspond to something.",
+   "trap": "<i>Dictate</i> (D) would mean the weather controls or causes the characters' feelings. The text only shows the two happening together, matching each other, not one causing the other."
+  },
+  {
+   "id": "A-rw2h-05",
+   "module": "rw2h",
+   "skill": "Words in Context",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Though the chemist's initial results were widely ______ in the scientific press, laboratories that later tried to repeat her experiments could not reproduce them, and the findings gradually fell out of favor.</p>",
+   "question": "Which choice completes the text with the most logical and precise word or phrase?",
+   "choices": [
+    "disputed",
+    "ignored",
+    "celebrated",
+    "concealed"
+   ],
+   "answer": "C",
+   "explanation": "\"Though\" needs a contrast with what came later (failed reproduction, falling out of favor). At first, then, the results were praised: <i>celebrated</i>.",
+   "trap": "<i>Disputed</i> (A) fits the eventual doubt, which makes it tempting, but then there is no contrast for \"Though\" to signal. <i>Ignored</i> (B) does not fit \"widely … in the scientific press.\""
+  },
+  {
+   "id": "A-rw2h-06",
+   "module": "rw2h",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Biologists have long held that the vivid colors of poison dart frogs serve a single purpose: to warn predators that the frogs are toxic. While studying one island population, however, a team led by Lucía Moreno noticed that females consistently chose to mate with the most brightly colored males. The team proposed that the colors also help attract mates, and suggested that the two functions might reinforce each other, since the brightest males would be both the best protected and the most sought after.</p>",
+   "question": "Which choice best describes the overall structure of the text?",
+   "choices": [
+    "It describes an experiment and then explains why its results were unreliable.",
+    "It compares the colors of two frog species and explains why one is more toxic.",
+    "It presents a long-standing explanation, reports an observation suggesting an additional explanation, and considers how the two explanations might work together.",
+    "It presents a long-standing explanation and then rejects it in favor of a newer one."
+   ],
+   "answer": "C",
+   "explanation": "Sentence 1: the traditional view (warning). Sentence 2: an observation (females choose bright males). Sentence 3: an <i>additional</i> function (\"also\") and how the two may \"reinforce each other.\"",
+   "trap": "D is the trap: the team does not reject the warning explanation. The word \"also\" shows the new idea is added to the old one, not replacing it."
+  },
+  {
+   "id": "A-rw2h-07",
+   "module": "rw2h",
+   "skill": "Text Structure and Purpose",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Some critics argue that poetry cannot truly be translated, since a poem's sound—its rhythm, rhyme, and music—cannot survive the move into another language. <u>Yet readers who know only English have been deeply moved, for generations, by translations of Homer and of the Chinese poet Li Bai.</u> Perhaps what survives translation is not a poem's exact sound but something else: its images, its emotional arc, its particular way of seeing.</p>",
+   "question": "Which choice best describes the function of the underlined sentence in the text as a whole?",
+   "choices": [
+    "It explains why Homer and Li Bai are more popular than other poets.",
+    "It supports the critics' claim that a poem's sound cannot be translated.",
+    "It summarizes the author's final conclusion about translation.",
+    "It offers evidence that complicates the critics' argument, preparing for the author's alternative view."
+   ],
+   "answer": "D",
+   "explanation": "\"Yet\" signals pushback: if translations still move readers, something important must survive translation. The next sentence then gives the author's alternative idea about what survives.",
+   "trap": "B misses the contrast word \"Yet.\" C is tempting because the sentence is important, but the author's conclusion comes in the <i>last</i> sentence (\"Perhaps what survives…\")."
+  },
+  {
+   "id": "A-rw2h-08",
+   "module": "rw2h",
+   "skill": "Cross-Text Connections",
+   "domain": "Craft and Structure",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p><b>Text 1</b><br>Many historians credit the printing press, introduced in Europe in the mid-1400s, with accelerating the spread of scientific ideas. Because a printer could produce hundreds of copies of a book in the time a scribe needed to copy one, new ideas could reach far more readers far more quickly.</p><p><b>Text 2</b><br>Historian Ingrid Solberg notes that scholars were already sharing ideas widely through letters and hand-copied manuscripts before print. In her view, print mattered most to science not because it was faster but because it was exact: every printed copy of a diagram, star chart, or table of numbers was identical, whereas each hand copy introduced new errors that piled up over generations.</p>",
+   "question": "Based on the texts, how would Solberg (Text 2) most likely respond to the historians' view in Text 1?",
+   "choices": [
+    "She would argue that print's most important contribution to science was the reliable reproduction of texts and images, not simply their faster spread.",
+    "She would deny that the printing press had any meaningful effect on science.",
+    "She would argue that hand-copied manuscripts were more accurate than printed books.",
+    "She would agree that the speed of printing was its most important benefit to science."
+   ],
+   "answer": "A",
+   "explanation": "Text 1 stresses speed and reach. Solberg says ideas already spread widely and that print \"mattered most … because it was exact.\" She shifts the emphasis from speed to accuracy.",
+   "trap": "C reverses her point: she says hand copies <i>introduced errors</i>. B is too extreme: she says print mattered, just for a different reason."
+  },
+  {
+   "id": "A-rw2h-09",
+   "module": "rw2h",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The letter arrived on a Tuesday, which Mrs. Albrecht later considered something of an insult; Tuesdays were for laundry and household accounts, not for news that would rearrange the rest of her life. She read it twice at the kitchen table, folded it into precise thirds, and carried the basket of wet sheets out to the line, as though the wind might set things back in their proper order.</p>",
+   "question": "Which choice best states the main idea of the text?",
+   "choices": [
+    "A woman decides to change her weekly schedule because of a letter.",
+    "A woman responds to unsettling news by holding on to her familiar routine.",
+    "A woman struggles to understand the confusing wording of a letter.",
+    "A woman is annoyed that an expected letter arrived later than she had hoped."
+   ],
+   "answer": "B",
+   "explanation": "The letter brings life-changing news, but Mrs. Albrecht folds it neatly and goes on hanging laundry, the normal Tuesday task. The details show her clinging to order and routine.",
+   "trap": "A is tempting because the news \"would rearrange the rest of her life,\" but in the scene itself she does the opposite: she carries on with her usual schedule."
+  },
+  {
+   "id": "A-rw2h-10",
+   "module": "rw2h",
+   "skill": "Central Ideas and Details",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Most stars in the Milky Way are red dwarfs: small, cool stars far dimmer than the Sun. Because red dwarfs are so numerous and burn their fuel so slowly that they can shine for trillions of years, some astronomers consider their planets promising places to search for life. Others caution that young red dwarfs often unleash powerful flares that could strip away the atmospheres of nearby planets, making those worlds far less hospitable.</p>",
+   "question": "Which choice best states the main idea of the text?",
+   "choices": [
+    "Red dwarfs have features that make their planets both promising and potentially problematic places to search for life.",
+    "Astronomers agree that red dwarfs are the best places to search for life.",
+    "Red dwarfs are the brightest and hottest stars in the Milky Way.",
+    "Planets orbiting red dwarfs cannot have atmospheres."
+   ],
+   "answer": "A",
+   "explanation": "The text gives one side (numerous, long-lived → promising) and the other (flares → less hospitable). The main idea combines both views.",
+   "trap": "D turns \"could strip away\" into \"cannot have,\" which is far too strong. B ignores the astronomers who caution against this view."
+  },
+  {
+   "id": "A-rw2h-11",
+   "module": "rw2h",
+   "skill": "Command of Evidence (Textual)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>In a short story, the narrator suggests that her older brother Teo's sharp attention to detail was both a gift and a burden to him.</p>",
+   "question": "Which quotation from the story most effectively illustrates the narrator's claim?",
+   "choices": [
+    "\"Teo could tell you which of the forty mailboxes on our street had a loose hinge and which neighbor had switched brands of coffee.\"",
+    "\"Teo noticed everything—the loose hinge on the Garcias' mailbox, the new brand of coffee next door—and he could never stop noticing, even on the nights he wished he could simply sleep.\"",
+    "\"Teo talked so much at dinner that our father eventually stopped trying to finish his own sentences.\"",
+    "\"Teo always said that one day he would travel to every country on the map pinned above his bed.\""
+   ],
+   "answer": "B",
+   "explanation": "The claim has two parts. B shows the gift (he noticed everything) and the burden (he could not stop, even when he wanted to sleep).",
+   "trap": "A shows only the gift: impressive attention to detail, with no sign that it troubles him. When a claim has two parts, the right quotation must show both."
+  },
+  {
+   "id": "A-rw2h-12",
+   "module": "rw2h",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<div class=\"caption\">Average one-way commute time in City Z (minutes)</div><table><tr><th>Travel mode</th><th>2015</th><th>2023</th></tr><tr><td>Car</td><td>28</td><td>34</td></tr><tr><td>Bus</td><td>41</td><td>36</td></tr><tr><td>Bicycle</td><td>22</td><td>21</td></tr></table><p>In 2018, City Z created dedicated bus lanes on its busiest streets. A city planner claims that since then, bus commutes have become faster even as car commutes have become slower.</p>",
+   "question": "Which choice most effectively uses data from the table to support the planner's claim?",
+   "choices": [
+    "The average bus commute fell from 41 to 36 minutes, while the average car commute rose from 28 to 34 minutes.",
+    "In both 2015 and 2023, bicycle commutes were shorter on average than car or bus commutes.",
+    "The average car commute rose by 6 minutes from 2015 to 2023.",
+    "In 2023, the average bus commute was still longer than the average car commute."
+   ],
+   "answer": "A",
+   "explanation": "The claim has two parts: bus commutes got faster and car commutes got slower. A gives the change for both (bus 41 → 36, car 28 → 34).",
+   "trap": "C supports only half of the claim (cars). D is true but does not address change over time at all."
+  },
+  {
+   "id": "A-rw2h-13",
+   "module": "rw2h",
+   "skill": "Command of Evidence (Quantitative)",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<div class=\"caption\">Bird species recorded at forest sites with different amounts of tree cover</div><table><tr><th>Tree cover (%)</th><th>Bird species recorded</th></tr><tr><td>10</td><td>12</td></tr><tr><td>30</td><td>19</td></tr><tr><td>50</td><td>27</td></tr><tr><td>70</td><td>28</td></tr></table><p>An ecologist studying the sites concluded that the number of bird species increased with tree cover but that the gains leveled off at high levels of cover. Comparing the sites, the ecologist noted that ______</p>",
+   "question": "Which choice most effectively uses data from the table to complete the statement?",
+   "choices": [
+    "the site with 70% tree cover had more bird species than any other site.",
+    "going from 50% to 70% tree cover added only 1 species, whereas going from 30% to 50% added 8.",
+    "the site with 10% tree cover had 12 bird species.",
+    "each increase of 20 percentage points in tree cover added at least 7 species."
+   ],
+   "answer": "B",
+   "explanation": "\"Leveled off\" means the increases got smaller at high cover. B compares the gain at the high end (27 → 28, +1) with the gain just before it (19 → 27, +8).",
+   "trap": "A is true, but it does not show the leveling off; it is consistent with steady growth too. D is false: from 50% to 70% only 1 species was added."
+  },
+  {
+   "id": "A-rw2h-14",
+   "module": "rw2h",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Fossil skulls show that a certain species of dinosaur had unusually large olfactory bulbs—the brain regions that process smell—relative to its body size. In living animals, large olfactory bulbs are associated with a keen sense of smell. Carrion (the remains of dead animals) tends to be scattered unpredictably across a landscape, so animals that feed on it benefit from detecting food from great distances. Thus, the finding about the dinosaur's olfactory bulbs ______</p>",
+   "question": "Which choice most logically completes the text?",
+   "choices": [
+    "indicates that the species lived and hunted in large groups.",
+    "proves that the species never hunted live prey.",
+    "suggests that the species had unusually poor eyesight.",
+    "is consistent with the hypothesis that the species fed at least partly on carrion."
+   ],
+   "answer": "D",
+   "explanation": "Large bulbs → keen smell; keen smell helps find scattered carrion. So the finding fits (is consistent with) the idea that the dinosaur scavenged.",
+   "trap": "B is far too strong. A good sense of smell is useful to hunters too, and the text never rules out hunting. \"Proves\" and \"never\" are red flags in inference questions."
+  },
+  {
+   "id": "A-rw2h-15",
+   "module": "rw2h",
+   "skill": "Inferences",
+   "domain": "Information and Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Linguists studying a language spoken in an isolated mountain valley found that it shares many words with a language spoken on the coast, 400 kilometers away, but very few words with the languages of the valleys in between. Because languages usually borrow most heavily from their nearest neighbors, this pattern suggests that ______</p>",
+   "question": "Which choice most logically completes the text?",
+   "choices": [
+    "the languages of the valleys in between are older than the coastal language.",
+    "the valley's speakers or their ancestors may once have lived near, or had close contact with, the coastal communities.",
+    "distance has no effect on how much languages borrow from one another.",
+    "the coastal language borrowed all of its words from the valley language."
+   ],
+   "answer": "B",
+   "explanation": "Normally, the nearby valley languages should share the most words. Since the distant coastal language shares more, the valley people probably had closer contact with the coast at some point, for example by migrating from there.",
+   "trap": "C contradicts the text's own premise that languages \"usually borrow most heavily from their nearest neighbors.\" D is too extreme (\"all of its words\") and reverses the direction without evidence."
+  },
+  {
+   "id": "A-rw2h-16",
+   "module": "rw2h",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The touring exhibition of medieval maps will travel to three cities next year: Lyon, ______ Turin, Italy; and Graz, Austria.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "France;",
+    "France:",
+    "France",
+    "France,"
+   ],
+   "answer": "A",
+   "explanation": "The items in this list already contain commas (\"Lyon, France\"). When list items have internal commas, separate the items with semicolons, as the rest of the sentence already does (\"Italy; and Graz\").",
+   "trap": "D looks normal for a list, but with commas inside the items, a comma here would make \"France\" and \"Turin\" look like separate items. Match the pattern already used later in the sentence."
+  },
+  {
+   "id": "A-rw2h-17",
+   "module": "rw2h",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>The survey team's findings stunned the conservation board ______ the beetle, long believed extinct, was thriving in three separate forests.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "board, that",
+    "board,",
+    "board:",
+    "board"
+   ],
+   "answer": "C",
+   "explanation": "Both sides are complete sentences, and the second explains <i>what</i> stunned the board. A colon can join two complete sentences when the second explains or expands on the first.",
+   "trap": "B is a <b>comma splice</b>. A (\"board, that the beetle…\") turns the second part into a clause that does not connect grammatically to \"stunned the conservation board.\""
+  },
+  {
+   "id": "A-rw2h-18",
+   "module": "rw2h",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>The painting that now hangs in the main hall of the city museum ______ was rescued from a warehouse fire in 1921.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "museum",
+    "museum—",
+    "museum;",
+    "museum,"
+   ],
+   "answer": "A",
+   "explanation": "\"The painting that now hangs in the main hall of the city museum\" is the full subject, and \"was rescued\" is the verb. Never separate a subject from its verb with a single punctuation mark. The \"that\" clause is essential (it tells which painting), so it takes no commas.",
+   "trap": "D is tempting because the subject is long, and a pause feels natural. But a single comma between a subject and its verb is always wrong on the SAT."
+  },
+  {
+   "id": "A-rw2h-19",
+   "module": "rw2h",
+   "skill": "Boundaries",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Most of the town's historic buildings survived the earthquake with only minor damage. The old clock ______ collapsed completely.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "tower; however",
+    "tower however",
+    "tower, however;",
+    "tower, however,"
+   ],
+   "answer": "D",
+   "explanation": "\"The old clock tower collapsed completely\" is one clause, and \"however\" is an interrupter placed in the middle of it. Set it off with a pair of commas.",
+   "trap": "A puts a semicolon in the middle of a single sentence: \"The old clock tower\" is not a complete sentence, so a semicolon cannot follow it. Compare: use \"; however,\" only when \"however\" begins a new complete clause."
+  },
+  {
+   "id": "A-rw2h-21",
+   "module": "rw2h",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>The city orchestra, which had not performed in public for nearly two years, opened ______ new season with a program devoted entirely to living composers.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "their",
+    "they're",
+    "its",
+    "it's"
+   ],
+   "answer": "C",
+   "explanation": "The pronoun refers to \"the orchestra,\" a single group, so it takes a singular pronoun. The possessive form is \"its\" (no apostrophe).",
+   "trap": "A (\"their\") is tempting because an orchestra has many members, but collective nouns like orchestra, team and committee are singular on the SAT. D (\"it's\") means \"it is.\""
+  },
+  {
+   "id": "A-rw2h-20",
+   "module": "rw2h",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Neither the senator nor her advisers ______ willing to comment on the leaked report when reporters gathered outside the office.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "was",
+    "is",
+    "has been",
+    "were"
+   ],
+   "answer": "D",
+   "explanation": "With \"neither … nor\" (and \"either … or\"), the verb agrees with the subject <b>closer</b> to it. The closer subject is \"advisers\" (plural → they were). Past tense fits \"gathered.\"",
+   "trap": "A (\"was\") agrees with \"senator,\" the first subject. That would be correct only if the sentence were reversed: \"Neither her advisers nor the senator was…\""
+  },
+  {
+   "id": "A-rw2h-22",
+   "module": "rw2h",
+   "skill": "Form, Structure, and Sense",
+   "domain": "Standard English Conventions",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Analyzing the chemical makeup of ancient meteorites ______ scientists valuable clues about the materials that were present in the early solar system.</p>",
+   "question": "Which choice completes the text so that it conforms to the conventions of Standard English?",
+   "choices": [
+    "give",
+    "have given",
+    "gives",
+    "are giving"
+   ],
+   "answer": "C",
+   "explanation": "The subject is the -ing phrase \"Analyzing the chemical makeup of ancient meteorites,\" which names one activity. An -ing subject (a gerund) is singular: \"Analyzing … gives.\" Pronoun trick: replace the whole phrase with <i>it</i>.",
+   "trap": "A (\"give\") agrees with \"meteorites,\" the plural noun right before the verb. But that noun is inside the subject phrase, not the subject itself."
+  },
+  {
+   "id": "A-rw2h-23",
+   "module": "rw2h",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "<p>Most comets follow long, looping orbits that bring them close to the Sun only once every several decades or centuries. Comet Encke, ______ returns about every 3.3 years, one of the shortest orbital periods of any known comet.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "in addition,",
+    "by contrast,",
+    "for instance,",
+    "therefore,"
+   ],
+   "answer": "B",
+   "explanation": "Most comets return rarely; Encke returns often. That is a contrast.",
+   "trap": "C (\"for instance\") would make Encke an example of the long-orbit comets described in the first sentence, but it is the opposite case."
+  },
+  {
+   "id": "A-rw2h-24",
+   "module": "rw2h",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>The architect insisted that the library's main reading room have no overhead electric lights. ______ she designed tall, narrow windows along both long walls so that daylight would reach every desk.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Instead,",
+    "Nevertheless,",
+    "Similarly,",
+    "Meanwhile,"
+   ],
+   "answer": "A",
+   "explanation": "The windows are what she used in place of overhead lights. \"Instead\" introduces a replacement.",
+   "trap": "B (\"Nevertheless\") signals something that happens despite the previous point, but the windows are not in conflict with her choice; they carry it out."
+  },
+  {
+   "id": "A-rw2h-25",
+   "module": "rw2h",
+   "skill": "Transitions",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>Some historians have called the town's 1911 textile strike a failure, since the workers did not win the higher wages they had demanded. ______ the strike drew public attention to dangerous factory conditions and helped bring about the state's first workplace safety law the following year.</p>",
+   "question": "Which choice completes the text with the most logical transition?",
+   "choices": [
+    "Thus,",
+    "Even so,",
+    "In short,",
+    "Specifically,"
+   ],
+   "answer": "B",
+   "explanation": "The first sentence gives a reason to call the strike a failure; the second gives an important success. \"Even so\" introduces a point that holds true despite what was just said.",
+   "trap": "A (\"Thus\") would treat the safety law as a result of the strike being a failure, which reverses the logic."
+  },
+  {
+   "id": "A-rw2h-26",
+   "module": "rw2h",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul><li>A study examined whether background music affects reading comprehension.</li><li>Researchers divided 120 university students into three groups.</li><li>Each group read the same three passages: one group in silence, one while hearing instrumental music, and one while hearing songs with lyrics.</li><li>The group that heard songs with lyrics scored lowest on comprehension questions.</li><li>The silence and instrumental-music groups scored about the same.</li></ul>",
+   "question": "The student wants to describe the study's method. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "A study examined whether background music affects how well students understand what they read.",
+    "Reading in silence and reading with instrumental music produced about the same comprehension scores.",
+    "Researchers divided 120 students into three groups that read the same passages in silence, with instrumental music, or with songs containing lyrics.",
+    "Students who heard songs with lyrics scored lowest on comprehension questions."
+   ],
+   "answer": "C",
+   "explanation": "A method describes <i>how</i> the study was done: who took part, how they were grouped, and what each group did. C gives all of that.",
+   "trap": "B and D report <i>results</i>, not the method. A states the study's question or purpose, still not how it was carried out."
+  },
+  {
+   "id": "A-rw2h-27",
+   "module": "rw2h",
+   "skill": "Rhetorical Synthesis",
+   "domain": "Expression of Ideas",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "<p>While researching a topic, a student has taken the following notes:</p><ul><li>The Jacquard loom, introduced in France in 1804, used chains of punched cards to control the pattern being woven.</li><li>In the 1830s, Charles Babbage designed the Analytical Engine, a mechanical computer meant to read its instructions and data from punched cards.</li><li>The Analytical Engine was never completed.</li><li>Herman Hollerith's tabulating machine, used for the 1890 United States census, recorded data on punched cards.</li></ul>",
+   "question": "The student wants to emphasize a similarity among the three machines. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+   "choices": [
+    "The Jacquard loom was introduced in 1804, decades before Babbage designed his Analytical Engine in the 1830s.",
+    "Hollerith's tabulating machine was used for the 1890 United States census.",
+    "Unlike the Jacquard loom and Hollerith's tabulating machine, Babbage's Analytical Engine was never completed.",
+    "The Jacquard loom, Babbage's Analytical Engine, and Hollerith's tabulating machine all relied on punched cards, whether to control woven patterns, supply instructions, or record data."
+   ],
+   "answer": "D",
+   "explanation": "The goal is a <i>similarity</i> among <i>all three</i>. D names all three machines and the feature they share: punched cards.",
+   "trap": "C compares all three machines, which makes it look right, but it emphasizes a <i>difference</i> (\"Unlike\"). Check whether the goal says similarity or difference."
+  },
+  {
+   "id": "A-m1-01",
+   "module": "m1",
+   "skill": "Linear Equations in One Variable",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "If 4<i>x</i> − 7 = 21, what is the value of <i>x</i>?",
+   "choices": [
+    "28",
+    "14",
+    "3.5",
+    "7"
+   ],
+   "answer": "D",
+   "explanation": "Add 7 to both sides: 4x = 28. Divide by 4: x = 7.",
+   "trap": "14 (B) comes from adding 7 to 21 and then dividing by 2 instead of 4. 3.5 (C) comes from subtracting 7 instead of adding it: 4x = 14."
+  },
+  {
+   "id": "A-m1-02",
+   "module": "m1",
+   "skill": "Linear Equations in Two Variables",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "A plumber charges a fixed fee of $65 for each visit plus $48 for each hour of work. Which equation gives the total charge <i>C</i>, in dollars, for a visit that lasts <i>h</i> hours?",
+   "choices": [
+    "<i>C</i> = 48(<i>h</i> + 65)",
+    "<i>C</i> = 48<i>h</i> + 65",
+    "<i>C</i> = 65<i>h</i> + 48",
+    "<i>C</i> = 113<i>h</i>"
+   ],
+   "answer": "B",
+   "explanation": "The hourly rate multiplies the hours (48h) and the fixed fee is added once (+65): C = 48h + 65.",
+   "trap": "C swaps the two numbers. Quick check: a 1-hour visit should cost 65 + 48 = $113. C also gives 113 for 1 hour, so test 2 hours: 48(2) + 65 = 161 is right, but 65(2) + 48 = 178 is not."
+  },
+  {
+   "id": "A-m1-03",
+   "module": "m1",
+   "skill": "Ratios, Rates, and Percentages",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "A bread recipe uses 3 cups of flour for every 2 cups of water. How many cups of flour are needed for 10 cups of water?",
+   "choices": [
+    "15",
+    "12",
+    "20",
+    "30"
+   ],
+   "answer": "A",
+   "explanation": "Set up the ratio: 3/2 = f/10, so f = 10 × 3/2 = 15.",
+   "trap": "20/3 ≈ 6.67 would come from flipping the ratio (2/3 × 10). Always line up the units: flour on top in both fractions."
+  },
+  {
+   "id": "A-m1-04",
+   "module": "m1",
+   "skill": "Linear Functions",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "spr",
+   "passage": "",
+   "question": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 5<i>x</i> + 3. What is the value of <i>f</i>(−2)?",
+   "choices": [],
+   "answer": "-7",
+   "explanation": "Substitute −2 for x: 5(−2) + 3 = −10 + 3 = −7.",
+   "trap": "A common slip is −10 − 3 = −13. The +3 stays +3.",
+   "accept": [
+    "-7"
+   ]
+  },
+  {
+   "id": "A-m1-05",
+   "module": "m1",
+   "skill": "Equivalent Expressions",
+   "domain": "Advanced Math",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "Which expression is equivalent to 3(2<i>x</i> − 5) + 4<i>x</i>?",
+   "choices": [
+    "10<i>x</i> − 15",
+    "10<i>x</i> + 15",
+    "10<i>x</i> − 5",
+    "6<i>x</i> − 11"
+   ],
+   "answer": "A",
+   "explanation": "Distribute: 6x − 15 + 4x = 10x − 15.",
+   "trap": "C forgets to multiply the 5 by 3 (it gives 10x − 5)."
+  },
+  {
+   "id": "A-m1-06",
+   "module": "m1",
+   "skill": "Statistics and Data",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "The list shows the number of minutes 6 students spent on a homework assignment: 12, 15, 15, 18, 20, 22. What is the median of the list?",
+   "choices": [
+    "18",
+    "16.5",
+    "15",
+    "17"
+   ],
+   "answer": "B",
+   "explanation": "With 6 values (an even number), the median is the mean of the two middle values: (15 + 18)/2 = 16.5.",
+   "trap": "15 (C) is the mode (most frequent value), not the median. 17 (D) is the mean: 102/6 = 17."
+  },
+  {
+   "id": "A-m1-07",
+   "module": "m1",
+   "skill": "Systems of Linear Equations",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "<div class=\"passage\"><i>x</i> + <i>y</i> = 14<br><i>x</i> − <i>y</i> = 4</div>What is the value of <i>x</i> in the solution to the system of equations above?",
+   "choices": [
+    "5",
+    "10",
+    "9",
+    "18"
+   ],
+   "answer": "C",
+   "explanation": "Add the equations: 2x = 18, so x = 9 (and y = 5).",
+   "trap": "5 (A) is the value of y. Always check which variable the question asks for."
+  },
+  {
+   "id": "A-m1-08",
+   "module": "m1",
+   "skill": "Linear Equations in Two Variables",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "A delivery company uses the equation <i>C</i> = 2.5<i>w</i> + 12 to find the cost <i>C</i>, in dollars, of shipping a package that weighs <i>w</i> kilograms. If a package cost $47 to ship, what is its weight, in kilograms?",
+   "choices": [],
+   "answer": "14",
+   "explanation": "Substitute C = 47: 47 = 2.5w + 12, so 2.5w = 35 and w = 14.",
+   "trap": "Dividing 47 by 2.5 (= 18.8) forgets to subtract the fixed $12 first.",
+   "accept": [
+    "14"
+   ]
+  },
+  {
+   "id": "A-m1-09",
+   "module": "m1",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "How many distinct real solutions does the equation 2<i>x</i><sup>2</sup> − 4<i>x</i> + 5 = 0 have?",
+   "choices": [
+    "Infinitely many",
+    "Exactly one",
+    "Exactly two",
+    "Zero"
+   ],
+   "answer": "D",
+   "explanation": "Use the discriminant b² − 4ac with a = 2, b = −4, c = 5: (−4)² − 4(2)(5) = 16 − 40 = −24. A negative discriminant means no real solutions. (Positive → two solutions, zero → one solution.)",
+   "trap": "Students often compute b² as −16 instead of +16. (−4)² = 16. Then 16 − 40 is negative, so there are zero real solutions, not two."
+  },
+  {
+   "id": "A-m1-10",
+   "module": "m1",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "A town has a population of 8,000, and the population increases by 3% each year. Which function gives the population <i>P</i> of the town <i>t</i> years from now?",
+   "choices": [
+    "<i>P</i> = 8,000(0.03)<sup><i>t</i></sup>",
+    "<i>P</i> = 8,000(1.3)<sup><i>t</i></sup>",
+    "<i>P</i> = 8,000(1.03)<sup><i>t</i></sup>",
+    "<i>P</i> = 8,000 + 1.03<i>t</i>"
+   ],
+   "answer": "C",
+   "explanation": "Growth by 3% means each year's population is 100% + 3% = 103% of the previous year's, so multiply by 1.03 each year: P = 8000(1.03)^t.",
+   "trap": "A uses 0.03 as the growth factor. That would shrink the population to 3% of its size every year. The factor for a % increase is 1 + rate."
+  },
+  {
+   "id": "A-m1-11",
+   "module": "m1",
+   "skill": "Linear Inequalities",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "A gym charges a one-time sign-up fee of $40 plus $25 per month. Kai wants to spend at most $300 in total on the gym. Which inequality represents the number of months, <i>m</i>, Kai can be a member?",
+   "choices": [
+    "25 + 40<i>m</i> ≤ 300",
+    "65<i>m</i> ≤ 300",
+    "40 + 25<i>m</i> ≥ 300",
+    "40 + 25<i>m</i> ≤ 300"
+   ],
+   "answer": "D",
+   "explanation": "Total cost = 40 + 25m, and \"at most $300\" means ≤ 300. (Kai can afford at most 10 months.)",
+   "trap": "C uses ≥, which means \"at least.\" Translate carefully: <i>at most</i> → ≤, <i>at least</i> → ≥."
+  },
+  {
+   "id": "A-m1-12",
+   "module": "m1",
+   "skill": "Circles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "The equation <i>x</i><sup>2</sup> + <i>y</i><sup>2</sup> − 6<i>x</i> + 4<i>y</i> − 12 = 0 defines a circle in the <i>x</i><i>y</i>-plane. What is the radius of the circle?",
+   "choices": [
+    "25",
+    "5",
+    "12",
+    "√12"
+   ],
+   "answer": "B",
+   "explanation": "Complete the square: (x² − 6x + 9) + (y² + 4y + 4) = 12 + 9 + 4, so (x − 3)² + (y + 2)² = 25. The radius is √25 = 5.",
+   "trap": "25 (A) is r², not r. √12 (D) forgets to add the 9 and 4 to the right side when completing the square."
+  },
+  {
+   "id": "A-m1-13",
+   "module": "m1",
+   "skill": "Right Triangles and Trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "In right triangle <i>ABC</i>, angle <i>C</i> is a right angle, <i>AC</i> = 8, and <i>BC</i> = 15. What is the value of sin <i>A</i>?",
+   "choices": [],
+   "answer": "15/17",
+   "explanation": "The hypotenuse is AB = √(8² + 15²) = √289 = 17. For angle A, the opposite side is BC = 15, so sin A = opposite/hypotenuse = 15/17 (≈ .8824).",
+   "trap": "8/17 is cos A (adjacent/hypotenuse). Mark the angle first, then find the side across from it. SOH-CAH-TOA.",
+   "accept": [
+    "15/17"
+   ]
+  },
+  {
+   "id": "A-m1-14",
+   "module": "m1",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>x</i><sup>2</sup> − 6<i>x</i> + 5. What is the minimum value of <i>f</i>(<i>x</i>)?",
+   "choices": [
+    "−9",
+    "5",
+    "−4",
+    "3"
+   ],
+   "answer": "C",
+   "explanation": "The vertex is at x = −b/(2a) = 6/2 = 3. Then f(3) = 9 − 18 + 5 = −4, the minimum value. (In Desmos, click the vertex of the graph.)",
+   "trap": "3 (D) is the x-coordinate of the vertex, not the minimum value of f. The question asks for the y-value."
+  },
+  {
+   "id": "A-m1-15",
+   "module": "m1",
+   "skill": "Systems of Linear Equations",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "A theater sold 300 tickets for a total of $4,400. Adult tickets cost $18 each and student tickets cost $10 each. How many student tickets were sold?",
+   "choices": [],
+   "answer": "125",
+   "explanation": "Let a = adult, s = student. a + s = 300 and 18a + 10s = 4,400. Substitute a = 300 − s: 18(300 − s) + 10s = 4,400 → 5,400 − 8s = 4,400 → s = 125 (and a = 175).",
+   "trap": "175 is the number of <i>adult</i> tickets. Define your variables at the start and re-read what is asked.",
+   "accept": [
+    "125"
+   ]
+  },
+  {
+   "id": "A-m1-16",
+   "module": "m1",
+   "skill": "Equivalent Expressions",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "Which expression is equivalent to (<i>x</i><sup>2</sup> − 9)/(<i>x</i> + 3) for <i>x</i> ≠ −3?",
+   "choices": [
+    "<i>x</i> − 9",
+    "<i>x</i><sup>2</sup> − 3",
+    "<i>x</i> + 3",
+    "<i>x</i> − 3"
+   ],
+   "answer": "D",
+   "explanation": "Factor the difference of squares: x² − 9 = (x − 3)(x + 3). Cancel (x + 3) to get x − 3.",
+   "trap": "C (x + 3) is the factor that cancels, not what is left. Check with a number: x = 5 gives 16/8 = 2 = 5 − 3."
+  },
+  {
+   "id": "A-m1-17",
+   "module": "m1",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "In the equation <i>x</i><sup>2</sup> + <i>k</i><i>x</i> + 16 = 0, <i>k</i> is a positive constant. If the equation has exactly one real solution, what is the value of <i>k</i>?",
+   "choices": [
+    "8",
+    "4",
+    "32",
+    "16"
+   ],
+   "answer": "A",
+   "explanation": "Exactly one real solution means the discriminant is zero: k² − 4(1)(16) = 0, so k² = 64 and k = 8 (positive).",
+   "trap": "4 (B) comes from setting k² = 16, which forgets the 4 in 4ac. Write out b² − 4ac = 0 with every number in place: k² − 4(1)(16) = k² − 64."
+  },
+  {
+   "id": "A-m1-18",
+   "module": "m1",
+   "skill": "Linear Functions",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "A line in the <i>x</i><i>y</i>-plane passes through the points (2, 7) and (6, 19). What is the <i>y</i>-intercept of the line?",
+   "choices": [
+    "1",
+    "3",
+    "7",
+    "−1"
+   ],
+   "answer": "A",
+   "explanation": "Slope = (19 − 7)/(6 − 2) = 12/4 = 3. Then 7 = 3(2) + b, so b = 1. The y-intercept is (0, 1).",
+   "trap": "3 (B) is the slope, not the intercept. 7 (C) is the y-value of the first point, not where the line crosses the y-axis."
+  },
+  {
+   "id": "A-m1-19",
+   "module": "m1",
+   "skill": "Area, Volume, Lines, and Angles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "A cylindrical water tank has a radius of 4 meters and a height of 9 meters. The tank is filled with water to 2/3 of its height. What is the volume of the water in the tank, in cubic meters?",
+   "choices": [
+    "144π",
+    "48π",
+    "96π",
+    "64π"
+   ],
+   "answer": "C",
+   "explanation": "The water forms a cylinder with radius 4 and height (2/3)(9) = 6. V = πr²h = π(16)(6) = 96π.",
+   "trap": "144π (A) is the volume of the full tank: π(16)(9). The question asks only for the water, which fills 2/3 of the height."
+  },
+  {
+   "id": "A-m1-20",
+   "module": "m1",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "",
+   "question": "<div class=\"passage\"><i>y</i> = <i>x</i><sup>2</sup> − 4<i>x</i> + 7<br><i>y</i> = 2<i>x</i> − 1</div>The graphs of the equations above intersect at two points. What is the sum of the <i>x</i>-coordinates of the two points?",
+   "choices": [],
+   "answer": "6",
+   "explanation": "Set the right sides equal: x² − 4x + 7 = 2x − 1 → x² − 6x + 8 = 0 → (x − 2)(x − 4) = 0. The x-coordinates are 2 and 4, and their sum is 6. (Desmos: graph both and click the intersections.)",
+   "trap": "Answering 8 confuses the sum with the product of the solutions (2 × 4 = 8). For x² + bx + c = 0, the sum is −b and the product is c.",
+   "accept": [
+    "6"
+   ]
+  },
+  {
+   "id": "A-m1-21",
+   "module": "m1",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "A radioactive substance decays so that the amount remaining is cut in half every 6 hours. A sample starts with 800 grams. Which function gives the amount <i>A</i>, in grams, remaining after <i>t</i> hours?",
+   "choices": [
+    "<i>A</i> = 800(1/2)<sup>6<i>t</i></sup>",
+    "<i>A</i> = 800(1/2)<sup><i>t</i>/6</sup>",
+    "<i>A</i> = 400<sup><i>t</i>/6</sup>",
+    "<i>A</i> = 800(6)<sup>−<i>t</i>/2</sup>"
+   ],
+   "answer": "B",
+   "explanation": "The amount is multiplied by 1/2 once every 6 hours, so the number of halvings after t hours is t/6: A = 800(1/2)^(t/6). Check: t = 6 gives 800(1/2) = 400.",
+   "trap": "A uses 6t as the exponent, which would halve the amount 6 times every hour. Test a value: at t = 6 hours, A gives 800(1/2)^36, almost zero."
+  },
+  {
+   "id": "A-m1-22",
+   "module": "m1",
+   "skill": "Probability",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "<div class=\"caption\">Survey results</div><table><tr><th></th><th>Plays an instrument</th><th>Does not play</th><th>Total</th></tr><tr><td>Grade 10</td><td>30</td><td>70</td><td>100</td></tr><tr><td>Grade 11</td><td>45</td><td>55</td><td>100</td></tr><tr><td>Total</td><td>75</td><td>125</td><td>200</td></tr></table>",
+   "question": "A school surveyed 200 students in grades 10 and 11 about whether they play a musical instrument. The results are shown in the table. If a student who plays an instrument is selected at random, what is the probability that the student is in grade 11?",
+   "choices": [],
+   "answer": "3/5",
+   "explanation": "\"A student who plays an instrument\" limits the group to the 75 instrument players. Of these, 45 are in grade 11: 45/75 = 3/5 = 0.6.",
+   "trap": "45/200 uses all students as the denominator. 45/100 uses only grade 11. In conditional probability, the \"who…\" condition becomes the denominator.",
+   "accept": [
+    "3/5",
+    ".6",
+    "0.6",
+    "9/15",
+    "45/75"
+   ]
+  },
+  {
+   "id": "A-m2e-01",
+   "module": "m2e",
+   "skill": "Linear Equations in One Variable",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "If <i>x</i>/3 + 2 = 8, what is the value of <i>x</i>?",
+   "choices": [
+    "2",
+    "6",
+    "18",
+    "30"
+   ],
+   "answer": "C",
+   "explanation": "Subtract 2: x/3 = 6. Multiply by 3: x = 18.",
+   "trap": "2 (A) comes from dividing 6 by 3 instead of multiplying. To undo division by 3, multiply by 3."
+  },
+  {
+   "id": "A-m2e-02",
+   "module": "m2e",
+   "skill": "Linear Equations in Two Variables",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "Tickets to a science museum cost $12 each, and parking costs $8 per car. A family arrives in one car and spends a total of $92 on tickets and parking. Which equation can be used to find <i>n</i>, the number of tickets the family bought?",
+   "choices": [
+    "12(<i>n</i> + 8) = 92",
+    "12<i>n</i> + 8 = 92",
+    "20<i>n</i> = 92",
+    "8<i>n</i> + 12 = 92"
+   ],
+   "answer": "B",
+   "explanation": "Each ticket costs 12, so n tickets cost 12n. Parking is paid once: + 8. Total: 12n + 8 = 92 (so n = 7).",
+   "trap": "D attaches the $8 to each ticket and the $12 to the car. Ask: which cost repeats (gets multiplied) and which is paid only once?"
+  },
+  {
+   "id": "A-m2e-04",
+   "module": "m2e",
+   "skill": "Linear Functions",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "What is the slope of the line with equation <i>y</i> = −2<i>x</i> + 5?",
+   "choices": [
+    "−2",
+    "2",
+    "5",
+    "−5"
+   ],
+   "answer": "A",
+   "explanation": "In y = mx + b, m is the slope. Here m = −2.",
+   "trap": "5 (C) is the y-intercept (b), not the slope."
+  },
+  {
+   "id": "A-m2e-06",
+   "module": "m2e",
+   "skill": "Systems of Linear Equations",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "<div class=\"passage\"><i>y</i> = 3<i>x</i><br><i>x</i> + <i>y</i> = 20</div>What is the value of <i>x</i> in the solution to the system of equations above?",
+   "choices": [
+    "5",
+    "15",
+    "4",
+    "20/3"
+   ],
+   "answer": "A",
+   "explanation": "Substitute y = 3x into the second equation: x + 3x = 20, so 4x = 20 and x = 5.",
+   "trap": "15 (B) is the value of y (3 × 5). Re-read which variable is asked for."
+  },
+  {
+   "id": "A-m2e-08",
+   "module": "m2e",
+   "skill": "Linear Inequalities",
+   "domain": "Algebra",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "Which of the following values of <i>x</i> satisfies the inequality 3<i>x</i> − 4 > 11?",
+   "choices": [
+    "2",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "explanation": "Solve: 3x > 15, so x > 5. Only 6 is greater than 5.",
+   "trap": "5 (D) makes 3x − 4 equal to 11, but the inequality is strict (>), so 5 itself does not work."
+  },
+  {
+   "id": "A-m2e-09",
+   "module": "m2e",
+   "skill": "Equivalent Expressions",
+   "domain": "Advanced Math",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "Which expression is equivalent to (3<i>x</i> + 2) + (5<i>x</i> − 7)?",
+   "choices": [
+    "8<i>x</i> + 9",
+    "15<i>x</i> − 14",
+    "2<i>x</i> − 5",
+    "8<i>x</i> − 5"
+   ],
+   "answer": "D",
+   "explanation": "Combine like terms: 3x + 5x = 8x and 2 − 7 = −5, giving 8x − 5.",
+   "trap": "A adds 2 + 7 instead of 2 − 7. Keep the sign that is in front of each number."
+  },
+  {
+   "id": "A-m2e-11",
+   "module": "m2e",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "How many distinct real solutions does the equation <i>x</i><sup>2</sup> − 6<i>x</i> + 9 = 0 have?",
+   "choices": [
+    "Infinitely many",
+    "Exactly two",
+    "Exactly one",
+    "Zero"
+   ],
+   "answer": "C",
+   "explanation": "Discriminant: b² − 4ac = (−6)² − 4(1)(9) = 36 − 36 = 0. A zero discriminant means exactly one real solution. (Also: x² − 6x + 9 = (x − 3)², so x = 3.)",
+   "trap": "Answering \"two\" because it is a quadratic. A quadratic can have 0, 1 or 2 real solutions, depending on the sign of b² − 4ac."
+  },
+  {
+   "id": "A-m2e-14",
+   "module": "m2e",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "A colony of bacteria starts with 50 cells, and the number of cells doubles every hour. How many cells will there be after 4 hours?",
+   "choices": [
+    "200",
+    "250",
+    "400",
+    "800"
+   ],
+   "answer": "D",
+   "explanation": "Doubling 4 times multiplies by 2⁴ = 16: 50 × 16 = 800.",
+   "trap": "C (400) doubles only 3 times. A (200) adds 50 × 4 instead of doubling: that is linear growth, but doubling is exponential."
+  },
+  {
+   "id": "A-m2e-17",
+   "module": "m2e",
+   "skill": "Ratios, Rates, and Percentages",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "A jacket that normally costs $60 is on sale for 25% off. What is the sale price of the jacket?",
+   "choices": [
+    "$15",
+    "$35",
+    "$75",
+    "$45"
+   ],
+   "answer": "D",
+   "explanation": "25% of 60 is 15. The sale price is 60 − 15 = $45. (Or: 75% of 60 = 0.75 × 60 = 45.)",
+   "trap": "15 (A) is the discount, not the sale price."
+  },
+  {
+   "id": "A-m2e-19",
+   "module": "m2e",
+   "skill": "Probability",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "easy",
+   "type": "mc",
+   "passage": "",
+   "question": "A spinner is divided into 8 equal sections numbered 1 through 8. If the spinner is spun once, what is the probability that it lands on a number greater than 5?",
+   "choices": [
+    "3/5",
+    "3/8",
+    "5/8",
+    "1/2"
+   ],
+   "answer": "B",
+   "explanation": "The numbers greater than 5 are 6, 7 and 8: 3 out of 8 equally likely outcomes, so 3/8.",
+   "trap": "D (1/2) assumes 5 is included. \"Greater than 5\" does not include 5."
+  },
+  {
+   "id": "A-m2e-03",
+   "module": "m2e",
+   "skill": "Linear Equations in Two Variables",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "A taxi ride costs $3.50 to start plus $2.25 for each mile driven. If a ride cost a total of $26.00, how many miles long was the ride?",
+   "choices": [],
+   "answer": "10",
+   "explanation": "Write the equation: 3.50 + 2.25m = 26. Subtract 3.50: 2.25m = 22.50. Divide: m = 10.",
+   "trap": "26 ÷ 2.25 ≈ 11.6 ignores the $3.50 starting fee. Remove the fixed part first, then divide by the rate.",
+   "accept": [
+    "10"
+   ]
+  },
+  {
+   "id": "A-m2e-05",
+   "module": "m2e",
+   "skill": "Linear Functions",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "A candle is 30 centimeters tall when it is lit, and it burns down at a constant rate of 1.5 centimeters per hour. Which function gives the height <i>h</i>, in centimeters, of the candle <i>t</i> hours after it is lit?",
+   "choices": [
+    "<i>h</i>(<i>t</i>) = 1.5 − 30<i>t</i>",
+    "<i>h</i>(<i>t</i>) = 28.5<i>t</i>",
+    "<i>h</i>(<i>t</i>) = 30 − 1.5<i>t</i>",
+    "<i>h</i>(<i>t</i>) = 30 + 1.5<i>t</i>"
+   ],
+   "answer": "C",
+   "explanation": "Start at 30 and subtract 1.5 cm for every hour: h(t) = 30 − 1.5t.",
+   "trap": "D adds 1.5t, which would make the candle grow taller. When something decreases at a constant rate, the slope is negative."
+  },
+  {
+   "id": "A-m2e-07",
+   "module": "m2e",
+   "skill": "Systems of Linear Equations",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "A bakery sells muffins for $3 each and bagels for $2 each. One morning it sold 50 of these items for a total of $128. How many muffins did it sell that morning?",
+   "choices": [],
+   "answer": "28",
+   "explanation": "Let m = muffins, b = bagels. m + b = 50 and 3m + 2b = 128. Substitute b = 50 − m: 3m + 100 − 2m = 128, so m = 28 (and b = 22).",
+   "trap": "22 is the number of bagels. Fast check: 3(28) + 2(22) = 84 + 44 = 128 ✓.",
+   "accept": [
+    "28"
+   ]
+  },
+  {
+   "id": "A-m2e-10",
+   "module": "m2e",
+   "skill": "Equivalent Expressions",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "Which expression is equivalent to <i>x</i>(<i>x</i> + 4) − 2<i>x</i>?",
+   "choices": [
+    "<i>x</i><sup>2</sup> + 4<i>x</i> − 2",
+    "<i>x</i><sup>2</sup> + 2<i>x</i>",
+    "<i>x</i><sup>2</sup> + 6<i>x</i>",
+    "3<i>x</i><sup>2</sup>"
+   ],
+   "answer": "B",
+   "explanation": "Distribute: x² + 4x − 2x = x² + 2x.",
+   "trap": "C adds 2x instead of subtracting it."
+  },
+  {
+   "id": "A-m2e-12",
+   "module": "m2e",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "What are the solutions to the equation <i>x</i><sup>2</sup> − 2<i>x</i> − 15 = 0?",
+   "choices": [
+    "<i>x</i> = 5 and <i>x</i> = −3",
+    "<i>x</i> = 2 and <i>x</i> = −15",
+    "<i>x</i> = −5 and <i>x</i> = 3",
+    "<i>x</i> = 15 and <i>x</i> = −1"
+   ],
+   "answer": "A",
+   "explanation": "Factor: find two numbers that multiply to −15 and add to −2: −5 and 3. (x − 5)(x + 3) = 0, so x = 5 or x = −3.",
+   "trap": "C has the signs reversed. If the factors are (x − 5)(x + 3), the solutions are the values that make each factor zero: 5 and −3."
+  },
+  {
+   "id": "A-m2e-13",
+   "module": "m2e",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "What is the positive solution to the equation <i>x</i><sup>2</sup> = 4<i>x</i> + 21?",
+   "choices": [],
+   "answer": "7",
+   "explanation": "Move everything to one side: x² − 4x − 21 = 0. Factor: (x − 7)(x + 3) = 0. The positive solution is 7.",
+   "trap": "Answering 3 comes from a sign mistake in the factor (x + 3): it gives x = −3, which is negative.",
+   "accept": [
+    "7"
+   ]
+  },
+  {
+   "id": "A-m2e-15",
+   "module": "m2e",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = 3(2)<sup><i>x</i></sup>. What is the value of <i>f</i>(3)?",
+   "choices": [
+    "216",
+    "18",
+    "54",
+    "24"
+   ],
+   "answer": "D",
+   "explanation": "Exponent first: 2³ = 8. Then 3 × 8 = 24.",
+   "trap": "A (216) computes (3 × 2)³ = 6³. The exponent applies only to the 2, not to the 3 in front."
+  },
+  {
+   "id": "A-m2e-16",
+   "module": "m2e",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "A car was bought for $24,000, and its value decreases by 15% each year. Which expression gives the value of the car, in dollars, <i>t</i> years after it was bought?",
+   "choices": [
+    "24,000(0.85)<sup><i>t</i></sup>",
+    "24,000(0.15)<sup><i>t</i></sup>",
+    "24,000 − 0.85<i>t</i>",
+    "24,000(1.15)<sup><i>t</i></sup>"
+   ],
+   "answer": "A",
+   "explanation": "Losing 15% each year leaves 100% − 15% = 85% of the value, so multiply by 0.85 each year: 24,000(0.85)^t.",
+   "trap": "B uses 0.15, the amount <i>lost</i>, as the factor. The factor is what <i>remains</i>: 1 − 0.15 = 0.85."
+  },
+  {
+   "id": "A-m2e-18",
+   "module": "m2e",
+   "skill": "Statistics and Data",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "The mean of five numbers is 12. Four of the numbers are 10, 14, 9, and 15. What is the fifth number?",
+   "choices": [],
+   "answer": "12",
+   "explanation": "Mean × count = total: 12 × 5 = 60. The four known numbers add to 48. The fifth is 60 − 48 = 12.",
+   "trap": "Averaging the four known numbers (48/4 = 12) happens to give the same value here, but that method is wrong in general. Use total = mean × count.",
+   "accept": [
+    "12"
+   ]
+  },
+  {
+   "id": "A-m2e-20",
+   "module": "m2e",
+   "skill": "Area, Volume, Lines, and Angles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "A rectangle has a perimeter of 46 centimeters and a length of 15 centimeters. What is the area of the rectangle, in square centimeters?",
+   "choices": [],
+   "answer": "120",
+   "explanation": "Perimeter: 2(15) + 2w = 46, so 2w = 16 and w = 8. Area = 15 × 8 = 120.",
+   "trap": "Using 46 − 15 = 31 as the width forgets that the perimeter includes two lengths and two widths.",
+   "accept": [
+    "120"
+   ]
+  },
+  {
+   "id": "A-m2e-21",
+   "module": "m2e",
+   "skill": "Right Triangles and Trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "The two legs of a right triangle have lengths 6 and 8. What is the length of the hypotenuse?",
+   "choices": [
+    "14",
+    "√28",
+    "10",
+    "48"
+   ],
+   "answer": "C",
+   "explanation": "Pythagorean theorem: c² = 6² + 8² = 36 + 64 = 100, so c = 10.",
+   "trap": "14 (A) adds the legs directly. The sides of a right triangle satisfy a² + b² = c², not a + b = c."
+  },
+  {
+   "id": "A-m2e-22",
+   "module": "m2e",
+   "skill": "Circles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "medium",
+   "type": "spr",
+   "passage": "",
+   "question": "A circle has a circumference of 18π. What is the radius of the circle?",
+   "choices": [],
+   "answer": "9",
+   "explanation": "C = 2πr, so 2πr = 18π and r = 9.",
+   "trap": "18 is the diameter. Circumference uses 2πr (or πd).",
+   "accept": [
+    "9"
+   ]
+  },
+  {
+   "id": "A-m2h-01",
+   "module": "m2h",
+   "skill": "Linear Equations in One Variable",
+   "domain": "Algebra",
+   "difficulty": "medium",
+   "type": "mc",
+   "passage": "",
+   "question": "If 3(<i>x</i> − 4) = 2(<i>x</i> + 1) + 5, what is the value of <i>x</i>?",
+   "choices": [
+    "11",
+    "17",
+    "19",
+    "14"
+   ],
+   "answer": "C",
+   "explanation": "Distribute: 3x − 12 = 2x + 2 + 5 = 2x + 7. Subtract 2x and add 12: x = 19.",
+   "trap": "11 (A) comes from writing 3x − 4 instead of 3x − 12 (not distributing the 3 to the 4). 14 (D) comes from dropping the + 5. Distribute to every term in the parentheses and keep every term."
+  },
+  {
+   "id": "A-m2h-02",
+   "module": "m2h",
+   "skill": "Linear Equations in Two Variables",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "",
+   "question": "A store manager uses the equation 4<i>x</i> + 6<i>y</i> = 84 to plan a purchase of <i>x</i> boxes of pens and <i>y</i> boxes of markers. If the manager buys twice as many boxes of pens as boxes of markers, how many boxes of markers does the manager buy?",
+   "choices": [],
+   "answer": "6",
+   "explanation": "\"Twice as many pens as markers\" means x = 2y. Substitute: 4(2y) + 6y = 84 → 14y = 84 → y = 6 (and x = 12).",
+   "trap": "Writing y = 2x reverses the relationship. Test with words: if markers = 6, pens = 12. Pens are the larger amount, so x = 2y.",
+   "accept": [
+    "6"
+   ]
+  },
+  {
+   "id": "A-m2h-03",
+   "module": "m2h",
+   "skill": "Linear Equations in Two Variables",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "A utility company uses the equation <i>C</i> = 0.12<i>k</i> + 18 to find a household's monthly electricity cost <i>C</i>, in dollars, for <i>k</i> kilowatt-hours (kWh) of electricity used. In March, a household's cost was $66. In April, the household used 150 kWh more than in March. What was the household's cost in April?",
+   "choices": [
+    "$102",
+    "$66.12",
+    "$80",
+    "$84"
+   ],
+   "answer": "D",
+   "explanation": "Each extra kWh adds $0.12, so 150 more kWh adds 0.12 × 150 = $18: 66 + 18 = $84. (Check: March use was (66 − 18)/0.12 = 400 kWh; April = 550 kWh → 0.12(550) + 18 = 84.)",
+   "trap": "A ($102) adds the $18 fixed fee a second time on top of the extra usage. The fixed fee is charged once per month and is already inside the $66."
+  },
+  {
+   "id": "A-m2h-04",
+   "module": "m2h",
+   "skill": "Linear Functions",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "For the linear function <i>f</i>, <i>f</i>(1) = 5 and <i>f</i>(4) = 17. Which equation defines <i>f</i>?",
+   "choices": [
+    "<i>f</i>(<i>x</i>) = 3<i>x</i> + 2",
+    "<i>f</i>(<i>x</i>) = 4<i>x</i> + 5",
+    "<i>f</i>(<i>x</i>) = 12<i>x</i> − 7",
+    "<i>f</i>(<i>x</i>) = 4<i>x</i> + 1"
+   ],
+   "answer": "D",
+   "explanation": "Slope = (17 − 5)/(4 − 1) = 4. Then 5 = 4(1) + b, so b = 1: f(x) = 4x + 1.",
+   "trap": "B uses the point's y-value 5 as the intercept. The y-intercept is f(0), not f(1). Check B: f(1) = 9, not 5."
+  },
+  {
+   "id": "A-m2h-05",
+   "module": "m2h",
+   "skill": "Linear Functions",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "",
+   "question": "Line ℓ in the <i>x</i><i>y</i>-plane is perpendicular to the line <i>y</i> = (2/3)<i>x</i> − 4 and passes through the point (6, 1). What is the <i>y</i>-coordinate of the <i>y</i>-intercept of line ℓ?",
+   "choices": [],
+   "answer": "10",
+   "explanation": "Perpendicular slopes are negative reciprocals: the slope of ℓ is −3/2. Then 1 = (−3/2)(6) + b = −9 + b, so b = 10.",
+   "trap": "Using the reciprocal 3/2 without changing the sign gives b = −8. Perpendicular means flip <i>and</i> change sign.",
+   "accept": [
+    "10"
+   ]
+  },
+  {
+   "id": "A-m2h-06",
+   "module": "m2h",
+   "skill": "Systems of Linear Equations",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "<div class=\"passage\">3<i>x</i> − 2<i>y</i> = 7<br>12<i>x</i> − 8<i>y</i> = <i>c</i></div>In the system of equations above, <i>c</i> is a constant. For what value of <i>c</i> does the system have infinitely many solutions?",
+   "choices": [
+    "28",
+    "4",
+    "7",
+    "21"
+   ],
+   "answer": "A",
+   "explanation": "Infinitely many solutions means the two equations describe the same line. Multiplying the first equation by 4 gives 12x − 8y = 28, so c = 28.",
+   "trap": "C (7) keeps the original constant without multiplying it. Every term, including the constant, must be multiplied by the same factor (4)."
+  },
+  {
+   "id": "A-m2h-07",
+   "module": "m2h",
+   "skill": "Systems of Linear Equations",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "",
+   "question": "A chemist mixes a 10% acid solution with a 40% acid solution to make 30 liters of a 20% acid solution. How many liters of the 10% solution does the chemist use?",
+   "choices": [],
+   "answer": "20",
+   "explanation": "Let a = liters of 10%, b = liters of 40%. Volume: a + b = 30. Acid: 0.10a + 0.40b = 0.20(30) = 6. Substitute b = 30 − a: 0.10a + 12 − 0.40a = 6 → −0.30a = −6 → a = 20.",
+   "trap": "10 is the amount of the 40% solution. Because 20% is closer to 10% than to 40%, you need more of the 10% solution, which is a quick sense check.",
+   "accept": [
+    "20"
+   ]
+  },
+  {
+   "id": "A-m2h-08",
+   "module": "m2h",
+   "skill": "Linear Inequalities",
+   "domain": "Algebra",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "A delivery van can safely carry at most 1,500 kilograms, including the driver. The driver weighs 80 kilograms, and each box weighs 35 kilograms. What is the maximum number of boxes the van can safely carry with the driver?",
+   "choices": [
+    "40",
+    "43",
+    "41",
+    "42"
+   ],
+   "answer": "A",
+   "explanation": "80 + 35n ≤ 1,500 → 35n ≤ 1,420 → n ≤ 40.57… Since n must be a whole number and must not exceed the limit, the maximum is 40.",
+   "trap": "C (41) rounds 40.57 up, which would put the van over the limit. D (42) forgets to subtract the driver's weight (1,500/35 ≈ 42.9)."
+  },
+  {
+   "id": "A-m2h-09",
+   "module": "m2h",
+   "skill": "Equivalent Expressions",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "Which expression is equivalent to (2<i>x</i> − 3)<sup>2</sup> − (<i>x</i> − 1)<sup>2</sup>?",
+   "choices": [
+    "3<i>x</i><sup>2</sup> + 8",
+    "3<i>x</i><sup>2</sup> − 14<i>x</i> + 10",
+    "3<i>x</i><sup>2</sup> − 10<i>x</i> + 8",
+    "3<i>x</i><sup>2</sup> − 10<i>x</i> + 10"
+   ],
+   "answer": "C",
+   "explanation": "(2x − 3)² = 4x² − 12x + 9 and (x − 1)² = x² − 2x + 1. Subtract every term: 4x² − 12x + 9 − x² + 2x − 1 = 3x² − 10x + 8.",
+   "trap": "D (3x² − 10x + 10) adds the 1 instead of subtracting it, and B does not distribute the minus sign to −2x and +1 at all. Put the second square in parentheses and distribute the minus sign to every term."
+  },
+  {
+   "id": "A-m2h-10",
+   "module": "m2h",
+   "skill": "Equivalent Expressions",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "For <i>x</i> > 0, which expression is equivalent to (<i>x</i><sup>5/2</sup> · <i>x</i><sup>−1/2</sup>) / <i>x</i><sup>1/2</sup>?",
+   "choices": [
+    "<i>x</i><sup>2</sup>",
+    "√<i>x</i>",
+    "1/√<i>x</i>",
+    "<i>x</i>√<i>x</i>"
+   ],
+   "answer": "D",
+   "explanation": "Add exponents when multiplying and subtract when dividing: 5/2 + (−1/2) − 1/2 = 3/2. And x^(3/2) = x¹ · x^(1/2) = x√x.",
+   "trap": "A (x²) forgets to subtract the 1/2 in the denominator: 5/2 − 1/2 = 2 is only the numerator."
+  },
+  {
+   "id": "A-m2h-11",
+   "module": "m2h",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "The equation <i>x</i><sup>2</sup> + <i>b</i><i>x</i> + 9 = 0, where <i>b</i> is a constant, has no real solutions. Which of the following could be the value of <i>b</i>?",
+   "choices": [
+    "5",
+    "−7",
+    "6",
+    "10"
+   ],
+   "answer": "A",
+   "explanation": "No real solutions means b² − 4ac < 0: b² − 36 < 0, so b² < 36 and −6 < b < 6. Only 5 is in that range.",
+   "trap": "C (6) gives b² − 36 = 0, which means exactly <b>one</b> solution, not zero. B (−7) has b² = 49 > 36. Remember to square negative values: (−7)² = 49."
+  },
+  {
+   "id": "A-m2h-12",
+   "module": "m2h",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "What is the sum of the solutions to the equation (<i>x</i> − 3)<sup>2</sup> = 4<i>x</i> − 15?",
+   "choices": [
+    "4",
+    "24",
+    "10",
+    "−10"
+   ],
+   "answer": "C",
+   "explanation": "Expand: x² − 6x + 9 = 4x − 15 → x² − 10x + 24 = 0 → (x − 4)(x − 6) = 0. The solutions are 4 and 6; their sum is 10.",
+   "trap": "B (24) is the <i>product</i> of the solutions. For x² + bx + c = 0 the sum is −b and the product is c."
+  },
+  {
+   "id": "A-m2h-13",
+   "module": "m2h",
+   "skill": "Nonlinear Equations",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "<div class=\"passage\"><i>y</i> = <i>x</i><sup>2</sup> + 2<br><i>y</i> = 2<i>x</i> + 1</div>How many real solutions does the system of equations above have?",
+   "choices": [
+    "Exactly two",
+    "Exactly one",
+    "Zero",
+    "Infinitely many"
+   ],
+   "answer": "B",
+   "explanation": "Set equal: x² + 2 = 2x + 1 → x² − 2x + 1 = 0 → (x − 1)² = 0. One real solution (the line is tangent to the parabola at (1, 3)). Discriminant: 4 − 4 = 0.",
+   "trap": "A (two) assumes a line always crosses a parabola twice. It can cross twice, touch once (tangent), or miss it entirely; the discriminant tells you which."
+  },
+  {
+   "id": "A-m2h-14",
+   "module": "m2h",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "The function <i>P</i>(<i>t</i>) = 1,200(1.05)<sup><i>t</i>/2</sup> models the population of a town <i>t</i> years after 2020. Which statement about the model is true?",
+   "choices": [
+    "The population increases by 10% every year.",
+    "The population increases by 5% every year.",
+    "The population increases by 2.5% every year.",
+    "The population increases by 5% every 2 years."
+   ],
+   "answer": "D",
+   "explanation": "When t increases by 2, the exponent t/2 increases by 1, so the population is multiplied by 1.05 once: a 5% increase every 2 years.",
+   "trap": "B (5% every year) ignores the /2 in the exponent. Each year the exponent grows by only 1/2, so yearly growth is (1.05)^(1/2) − 1 ≈ 2.47%, not 5%."
+  },
+  {
+   "id": "A-m2h-15",
+   "module": "m2h",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "",
+   "question": "The function <i>f</i> is defined by <i>f</i>(<i>x</i>) = <i>a</i>(<i>b</i>)<sup><i>x</i></sup>, where <i>a</i> and <i>b</i> are positive constants. The graph of <i>y</i> = <i>f</i>(<i>x</i>) passes through the points (0, 5) and (2, 45). What is the value of <i>f</i>(3)?",
+   "choices": [],
+   "answer": "135",
+   "explanation": "f(0) = a·b⁰ = a = 5. Then f(2) = 5b² = 45, so b² = 9 and b = 3. f(3) = 5 · 3³ = 135.",
+   "trap": "Treating it as linear (slope 20 → f(3) = 65) is the trap. With a(b)^x, the outputs are multiplied by b each step: 5, 15, 45, 135.",
+   "accept": [
+    "135"
+   ]
+  },
+  {
+   "id": "A-m2h-16",
+   "module": "m2h",
+   "skill": "Nonlinear Functions",
+   "domain": "Advanced Math",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "The function <i>g</i> is defined by <i>g</i>(<i>x</i>) = −2(<i>x</i> − 3)<sup>2</sup> + 8. For what nonzero value of <i>x</i> does <i>g</i>(<i>x</i>) = <i>g</i>(0)?",
+   "choices": [
+    "3",
+    "6",
+    "8",
+    "−6"
+   ],
+   "answer": "B",
+   "explanation": "The parabola is symmetric about its axis x = 3. The point x = 0 is 3 units left of the axis, so the matching point is 3 units right: x = 6. (Check: g(0) = g(6) = −10.)",
+   "trap": "A (3) is the axis of symmetry (the vertex), where g reaches its maximum of 8, not where it equals g(0)."
+  },
+  {
+   "id": "A-m2h-17",
+   "module": "m2h",
+   "skill": "Ratios, Rates, and Percentages",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "The price of a bicycle was increased by 20%. Later, the new price was decreased by 20%. The final price is what percent of the original price?",
+   "choices": [
+    "80%",
+    "96%",
+    "100%",
+    "104%"
+   ],
+   "answer": "B",
+   "explanation": "Multiply the factors: 1.20 × 0.80 = 0.96, so the final price is 96% of the original.",
+   "trap": "C (100%) assumes +20% and −20% cancel. They don't, because the 20% decrease is taken from a larger number."
+  },
+  {
+   "id": "A-m2h-18",
+   "module": "m2h",
+   "skill": "Statistics and Data",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "Data set A consists of the values 3, 5, 7, 9, and 11. Data set B consists of the same five values plus the value 40. By how much is the mean of data set B greater than the median of data set B?",
+   "choices": [
+    "0",
+    "4",
+    "4.5",
+    "5.5"
+   ],
+   "answer": "C",
+   "explanation": "Mean of B = (3 + 5 + 7 + 9 + 11 + 40)/6 = 75/6 = 12.5. Median of B (6 values) = (7 + 9)/2 = 8. Difference: 12.5 − 8 = 4.5. Note how the outlier 40 pulls the mean far more than the median.",
+   "trap": "B (4) uses 8.5 or 7 as the median. With six values, the median is the average of the 3rd and 4th values: 7 and 9."
+  },
+  {
+   "id": "A-m2h-19",
+   "module": "m2h",
+   "skill": "Probability",
+   "domain": "Problem-Solving and Data Analysis",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "",
+   "question": "A bag contains 5 red marbles, 3 blue marbles, and 2 green marbles. Two marbles are drawn at random, one after the other, without replacement. What is the probability that both marbles are red?",
+   "choices": [],
+   "answer": "2/9",
+   "explanation": "First draw: 5/10 red. After removing one red, 4 red remain out of 9: 4/9. Multiply: (5/10)(4/9) = 20/90 = 2/9.",
+   "trap": "(5/10)(5/10) = 1/4 treats the draws as if the first marble were put back. \"Without replacement\" changes the second fraction.",
+   "accept": [
+    "2/9",
+    "20/90",
+    "4/18",
+    "10/45"
+   ]
+  },
+  {
+   "id": "A-m2h-20",
+   "module": "m2h",
+   "skill": "Area, Volume, Lines, and Angles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "Two parallel lines are cut by a transversal. One angle formed measures (3<i>x</i> + 10)°, and its alternate interior angle measures (5<i>x</i> − 30)°. What is the measure, in degrees, of each of these angles?",
+   "choices": [
+    "40",
+    "70",
+    "110",
+    "20"
+   ],
+   "answer": "B",
+   "explanation": "Alternate interior angles are equal: 3x + 10 = 5x − 30 → 40 = 2x → x = 20. The angle is 3(20) + 10 = 70°.",
+   "trap": "D (20) is the value of x, not the angle. C (110) is the supplement, which you would get by wrongly setting the angles to add to 180°."
+  },
+  {
+   "id": "A-m2h-21",
+   "module": "m2h",
+   "skill": "Right Triangles and Trigonometry",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "hard",
+   "type": "mc",
+   "passage": "",
+   "question": "In right triangle <i>ABC</i>, angle <i>C</i> is a right angle and cos <i>A</i> = 5/13. What is the value of tan <i>A</i>?",
+   "choices": [
+    "12/5",
+    "5/12",
+    "13/5",
+    "12/13"
+   ],
+   "answer": "A",
+   "explanation": "cos A = adjacent/hypotenuse = 5/13, so the opposite side is √(13² − 5²) = 12. tan A = opposite/adjacent = 12/5.",
+   "trap": "B (5/12) is adjacent/opposite, the reciprocal. TOA: tan = opposite ÷ adjacent."
+  },
+  {
+   "id": "A-m2h-22",
+   "module": "m2h",
+   "skill": "Circles",
+   "domain": "Geometry and Trigonometry",
+   "difficulty": "hard",
+   "type": "spr",
+   "passage": "",
+   "question": "A circle has a radius of 10. An arc of the circle is intercepted by a central angle of 72°. The length of the arc is <i>k</i>π. What is the value of <i>k</i>?",
+   "choices": [],
+   "answer": "4",
+   "explanation": "Arc length = (angle/360) × 2πr = (72/360)(20π) = (1/5)(20π) = 4π, so k = 4.",
+   "trap": "Using the area formula instead, (72/360)(100π) = 20π, gives k = 20, which is the sector area, not the arc length.",
+   "accept": [
+    "4"
+   ]
+  }
+ ]
+}
