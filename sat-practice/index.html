@@ -3,111 +3,187 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Digital SAT Practice — Two Full Tests</title>
-<meta name="description" content="Two full-length, original Digital SAT-style practice tests with adaptive Module 2, timer, review and score report.">
-<link rel="stylesheet" href="css/style.css">
-<script>(function(){var t=localStorage.getItem('satprac-theme');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';document.documentElement.setAttribute('data-theme',t||'light');})();</script>
+<title>For Shriyukta</title>
+<meta name="claude:search" content="A romantic love-letter website for a girlfriend named Shriyukta, nicknamed Kanchi. It has a leopard-print design in gold, black and deep rose, a love letter, a list of reasons to love her, a photo gallery of couple photos, and a tap-to-reveal I love you in several languages. Also known as a love letter page or anniversary site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,600&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout idea: one warm dark world, leopard bands frame calm reading sections. */
+  --ink:#1b0b0a;
+  --ink-2:#2a1210;
+  --gold:#e0a24a;
+  --gold-deep:#a8631b;
+  --rose:#e8456b;
+  --cream:#fbeedc;
+  --display:"Cormorant Garamond",Georgia,serif;
+  --body:"Karla",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--body);font-size:18px;line-height:1.65}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;text-wrap:balance}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.leopard{background-color:#c9852b;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='%238a4a12' stroke='%231b0b0a' stroke-width='9' stroke-linecap='round'%3E%3Ccircle cx='45' cy='45' r='17' stroke-dasharray='62 30' transform='rotate(20 45 45)'/%3E%3Ccircle cx='160' cy='60' r='15' stroke-dasharray='55 28' transform='rotate(140 160 60)'/%3E%3Ccircle cx='95' cy='145' r='18' stroke-dasharray='68 30' transform='rotate(260 95 145)'/%3E%3Ccircle cx='195' cy='170' r='14' stroke-dasharray='50 26' transform='rotate(75 195 170)'/%3E%3Ccircle cx='20' cy='190' r='13' stroke-dasharray='46 24' transform='rotate(200 20 190)'/%3E%3Ccircle cx='125' cy='12' r='12' stroke-dasharray='42 22' transform='rotate(300 125 12)'/%3E%3C/g%3E%3Cg fill='%231b0b0a'%3E%3Cellipse cx='110' cy='90' rx='6' ry='4' transform='rotate(35 110 90)'/%3E%3Cellipse cx='15' cy='110' rx='5' ry='3' transform='rotate(-20 15 110)'/%3E%3Cellipse cx='175' cy='125' rx='5' ry='3.5' transform='rotate(60 175 125)'/%3E%3Cellipse cx='60' cy='100' rx='4' ry='3' transform='rotate(10 60 100)'/%3E%3Cellipse cx='145' cy='200' rx='6' ry='3.5' transform='rotate(-40 145 200)'/%3E%3Cellipse cx='200' cy='15' rx='5' ry='3' transform='rotate(25 200 15)'/%3E%3C/g%3E%3C/svg%3E");background-size:220px 220px}
+</style>
 </head>
 <body>
-<header class="topbar">
-  <span class="brand">Digital SAT Practice</span>
-  <button class="btn small" id="themeBtn">☾ Dark</button>
+
+<style>
+.hero{position:relative;padding:72px 20px 0}
+.hero-card{max-width:760px;margin:0 auto;background:var(--ink);border:3px solid var(--gold);border-radius:28px;padding:48px 28px 40px;text-align:center;box-shadow:0 0 0 10px var(--ink-2),0 24px 60px rgba(0,0,0,.55)}
+.kicker{font-size:14px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+.hero h1{font-size:clamp(56px,14vw,128px);line-height:.95;font-style:italic;color:var(--cream)}
+.hero h1 span{color:var(--rose)}
+.hero p.sub{font-family:var(--display);font-size:clamp(22px,4vw,30px);font-style:italic;color:var(--gold);margin:18px 0 0}
+.hero .nepali{margin:26px 0 0;font-size:20px;color:var(--cream);opacity:.9}
+.hero-foot{height:72px}
+.hero .newari{margin-top:26px;font-family:var(--display);font-style:italic;font-weight:700;font-size:clamp(40px,9vw,64px);color:var(--gold);line-height:1.2}
+.hero .newari small{font-family:var(--body);font-weight:400;font-style:normal;font-size:16px;color:var(--cream);opacity:.75;letter-spacing:.04em}
+</style>
+<header class="leopard hero">
+  <div class="hero-card">
+    <p class="kicker">A little website, just for you</p>
+    <h1>Shriyukta<span>.</span></h1>
+    <p class="sub">Kanchi, I built this to tell you how much I love you.</p>
+    <p class="nepali newari" lang="new">जि छन्त मतिना याना<br><small>Newari (Nepal Bhasa): ji chhanta matinā yānā</small></p>
+  </div>
+  <div class="hero-foot"></div>
 </header>
-<main class="wrap">
-  <h1>Two full Digital SAT practice tests</h1>
-  <p>Original questions written in the style, structure and difficulty range of the Digital SAT. Each test has four timed modules and an adaptive Module 2, just like Bluebook. After each module and at the end you get explanations, a review by skill, and a rough score estimate.</p>
 
-  <div class="grid2">
-    <div class="card">
-      <h2 style="margin-top:0">Practice Test A</h2>
-      <p class="small muted">98 questions · 2 h 14 min + optional break</p>
-      <p id="statusA" class="small"></p>
-      <div class="row"><a class="btn primary" href="test.html?t=A" id="goA">Start Test A</a><button class="btn small danger" data-reset="A">Reset</button></div>
-    </div>
-    <div class="card">
-      <h2 style="margin-top:0">Practice Test B</h2>
-      <p class="small muted">98 questions · 2 h 14 min + optional break</p>
-      <p id="statusB" class="small"></p>
-      <div class="row"><a class="btn primary" href="test.html?t=B" id="goB">Start Test B</a><button class="btn small danger" data-reset="B">Reset</button></div>
-    </div>
+<style>
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.letter{padding:72px 0 40px}
+.letter h2{font-size:clamp(36px,7vw,56px);font-style:italic;color:var(--gold);margin-bottom:24px}
+.letter p{margin:0 0 20px;font-size:20px}
+.letter .sign{font-family:var(--display);font-style:italic;font-size:30px;color:var(--rose);margin-top:32px}
+</style>
+<section class="letter">
+  <div class="wrap">
+    <h2>My dearest Kanchi,</h2>
+    <p>Some things are easier to say with a whole page than with a sentence, so I made you one.</p>
+    <p>Whenever I'm around you, it feels like home. It is a place where I feel safe, and a place where I feel comfort.</p>
+    <p>Sometimes, when we talk about serious things between us, I feel really sad. I really don't want to lose you. It is not up to me alone. We both have to work at it, together.</p>
+    <p>But every time I am with you, it is comfort. I am never sad around you. Being with you makes my mood feel really good. Sometimes I might have mood swings, and sometimes you might too, but when I am with you I feel pure fun. I feel loved, and I feel joyful.</p>
+    <p>The way I came to know you so fast should never be a weakness in our bond. I see it as a sign, and a good one. Let it be our motivation to get along and to build something in life together.</p>
+    <p class="sign">Always yours, Pragalv</p>
   </div>
+</section>
 
-  <h2>Test structure and timing</h2>
-  <div class="card table-scroll">
-    <table>
-      <tr><th>#</th><th>Module</th><th>Questions</th><th>Time</th></tr>
-      <tr><td>1</td><td>Reading and Writing, Module 1</td><td>27</td><td>32 min</td></tr>
-      <tr><td>2</td><td>Reading and Writing, Module 2 (adaptive)</td><td>27</td><td>32 min</td></tr>
-      <tr><td></td><td class="muted">Break (optional here)</td><td></td><td class="muted">10 min</td></tr>
-      <tr><td>3</td><td>Math, Module 1</td><td>22</td><td>35 min</td></tr>
-      <tr><td>4</td><td>Math, Module 2 (adaptive)</td><td>22</td><td>35 min</td></tr>
-      <tr><td></td><td><b>Total</b></td><td><b>98</b></td><td><b>2 h 14 min</b></td></tr>
-    </table>
-    <p class="small muted">Adaptive rule on this site: about 70% or more correct on Module 1 → harder Module 2; otherwise easier Module 2. (The real cut-off is not published.) Math modules link to the <a href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos graphing calculator</a> and include a reference sheet; about 1 in 4 Math questions asks you to type your answer.</p>
+<style>
+.band{height:56px}
+.reasons{padding:64px 0}
+.reasons h2{font-size:clamp(32px,6vw,48px);font-style:italic;margin-bottom:28px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.grid li{background:var(--ink-2);border:1.5px solid var(--gold-deep);border-radius:18px;padding:22px 20px;display:flex;gap:14px;align-items:flex-start}
+.grid .n{font-family:var(--display);font-size:34px;line-height:1;color:var(--rose);font-style:italic;min-width:34px}
+.grid h3{font-size:24px;color:var(--gold);margin-bottom:4px}
+.grid p{margin:0;font-size:16px}
+</style>
+<div class="leopard band" role="presentation"></div>
+<section class="reasons">
+  <div class="wrap">
+    <h2>Why I love you</h2>
+    <ol class="grid">
+      <li><span class="n">1</span><div><h3>Your smile</h3><p>It changes the whole room, and it changes my whole day.</p></div></li>
+      <li><span class="n">2</span><div><h3>Your heart</h3><p>You care deeply and honestly, and it shows in everything you do.</p></div></li>
+      <li><span class="n">3</span><div><h3>Your strength</h3><p>You go after what you want, and I love watching you do it.</p></div></li>
+      <li><span class="n">4</span><div><h3>Your fire</h3><p>A little wild, a little fierce, completely you.</p></div></li>
+      <li><span class="n">5</span><div><h3>How I feel with you</h3><p>Calm, happy and at home, wherever we are.</p></div></li>
+      <li><span class="n">6</span><div><h3>Just you</h3><p>There is no list long enough. You are the reason.</p></div></li>
+    </ol>
   </div>
+</section>
+<div class="leopard band" role="presentation"></div>
 
-  <h2>What the official blueprint says gets tested most</h2>
-  <p class="note"><b>Based on official test blueprint frequency, not a prediction of actual questions.</b> Nobody can know the specific questions on your test. What we can do is practise the skills in the same proportions as the real exam, which is how both tests here are built.</p>
-  <div class="card table-scroll">
-    <table>
-      <tr><th>Rank</th><th>Skill</th><th>How often (official specs)</th></tr>
-      <tr><td>1</td><td>R&amp;W: Words in context</td><td>Largest question type in Craft and Structure (~28% of R&amp;W)</td></tr>
-      <tr><td>2</td><td>R&amp;W: Boundaries (punctuation)</td><td>About half of Standard English Conventions (~26%)</td></tr>
-      <tr><td>3</td><td>R&amp;W: Form, structure, sense (agreement, verb forms)</td><td>Other half of Conventions</td></tr>
-      <tr><td>4</td><td>Math: Linear equations and functions, word problems</td><td>Algebra ≈ 35% of Math</td></tr>
-      <tr><td>5</td><td>Math: Nonlinear functions (quadratic, exponential)</td><td>Advanced Math ≈ 35% of Math</td></tr>
-      <tr><td>6</td><td>R&amp;W: Transitions</td><td>About 2–3 per module</td></tr>
-      <tr><td>7</td><td>R&amp;W: Command of evidence (text, tables, graphs)</td><td>Largest part of Information and Ideas (~26%)</td></tr>
-      <tr><td>8</td><td>Math: Systems of linear equations</td><td>Regular part of Algebra</td></tr>
-      <tr><td>9</td><td>Math: Quadratics incl. discriminant</td><td>Regular part of Advanced Math</td></tr>
-      <tr><td>10</td><td>R&amp;W: Rhetorical synthesis (notes)</td><td>About 2–3 per module, at the end</td></tr>
-    </table>
+<style>
+.gallery{padding:72px 0 64px}
+.gallery h2{font-size:clamp(32px,6vw,48px);font-style:italic;text-align:center;margin-bottom:8px}
+.gallery .hint{text-align:center;color:var(--gold);margin:0 0 28px;font-size:15px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 20px 24px;scrollbar-color:var(--gold-deep) var(--ink-2)}
+.shot{flex:0 0 min(78vw,300px);min-width:0;scroll-snap-align:center;background:var(--cream);color:var(--ink);padding:14px 14px 18px;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.5);transform:rotate(-1.5deg)}
+.shot:nth-child(even){transform:rotate(1.5deg)}
+.shot .ph{aspect-ratio:3/4;border:3px solid var(--gold);background:var(--ink);overflow:hidden}
+.shot .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.shot .ph b{display:block;font-family:var(--display);font-size:56px;line-height:1;color:var(--rose);font-weight:500}
+.shot figcaption{font-family:var(--display);font-style:italic;font-size:22px;margin-top:12px;text-align:center}
+.nav{display:flex;justify-content:center;gap:12px;margin-top:4px}
+.nav button{font:inherit;color:var(--cream);background:var(--ink-2);border:1.5px solid var(--gold);border-radius:999px;padding:8px 20px;cursor:pointer}
+.nav button:hover{background:var(--gold-deep)}
+</style>
+<section class="gallery">
+  <h2>Us</h2>
+  <p class="hint">Swipe through</p>
+  <div class="rail" id="rail">
+    <figure class="shot" style="margin:0"><div class="ph"><img src="photos/photo1.jpg" alt="Two of us in the train window" loading="lazy"></div><figcaption>On the train</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="ph"><img src="photos/photo2.jpg" alt="Us in the snow, her leopard scarf and me" loading="lazy"></div><figcaption>Winter together</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="ph"><img src="photos/photo3.jpg" alt="Held close in the mirror" loading="lazy"></div><figcaption>Close</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="ph"><img src="photos/photo4.jpg" alt="Side by side" loading="lazy"></div><figcaption>Side by side</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="ph"><img src="photos/photo5.jpg" alt="A heart at sunset" loading="lazy"></div><figcaption>Sunset heart</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="ph"><img src="photos/photo6.jpg" alt="Autumn leaves" loading="lazy"></div><figcaption>Autumn</figcaption></figure>
+    <figure class="shot" style="margin:0"><div class="ph"><img src="photos/photo7.jpg" alt="Together on the way" loading="lazy"></div><figcaption>On our way</figcaption></figure>
   </div>
+  <div class="nav"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+</section>
 
-  <h2>Domain weights used in each test</h2>
-  <div class="grid2">
-    <div class="card"><h3 style="margin-top:0">Reading and Writing (54)</h3>
-      <table>
-        <tr><td>Craft and Structure</td><td>~28%</td></tr>
-        <tr><td>Information and Ideas</td><td>~26%</td></tr>
-        <tr><td>Standard English Conventions</td><td>~26%</td></tr>
-        <tr><td>Expression of Ideas</td><td>~20%</td></tr>
-      </table></div>
-    <div class="card"><h3 style="margin-top:0">Math (44)</h3>
-      <table>
-        <tr><td>Algebra</td><td>~35%</td></tr>
-        <tr><td>Advanced Math</td><td>~35%</td></tr>
-        <tr><td>Problem-Solving and Data Analysis</td><td>~15%</td></tr>
-        <tr><td>Geometry and Trigonometry</td><td>~15%</td></tr>
-      </table></div>
+<style>
+.say{position:relative;padding:72px 20px;text-align:center;overflow:hidden}
+.say-card{max-width:620px;margin:0 auto;background:var(--ink);border:3px solid var(--gold);border-radius:28px;padding:40px 24px;box-shadow:0 0 0 10px var(--ink-2)}
+.say h2{font-size:clamp(30px,6vw,44px);font-style:italic;margin-bottom:12px}
+.say p{margin:0 0 22px}
+.say button.big{font:inherit;font-weight:600;font-size:20px;color:#fff;background:var(--rose);border:0;border-radius:999px;padding:14px 32px;cursor:pointer}
+.say button.big:hover{filter:brightness(1.1)}
+#line{min-height:2.6em;margin:26px 0 0;font-family:var(--display);font-size:clamp(28px,6vw,40px);font-style:italic;color:var(--gold)}
+#line small{display:block;font-family:var(--body);font-style:normal;font-size:14px;color:var(--cream);opacity:.75;letter-spacing:.08em}
+.heart{position:fixed;bottom:12%;color:var(--rose);font-size:28px;pointer-events:none;animation:rise 2.4s ease-out forwards;z-index:10}
+@keyframes rise{from{transform:translateY(0) scale(.6);opacity:1}to{transform:translateY(-70vh) scale(1.4);opacity:0}}
+footer{background:var(--ink);padding:36px 20px 48px;text-align:center;font-family:var(--display);font-style:italic;font-size:24px;color:var(--gold)}
+</style>
+<section class="leopard say">
+  <div class="say-card">
+    <h2>One more thing</h2>
+    <p>Tap the heart. I have a few ways to say it.</p>
+    <button type="button" class="big" id="tell">Tap me ♥</button>
+    <p id="line" aria-live="polite">I love you<small>English</small></p>
   </div>
+</section>
+<footer>Made with love, for Shriyukta, my Kanchi ♥</footer>
 
-  <h2>Tips for tonight</h2>
-  <div class="card small">
-    <ul>
-      <li>Take a test in one sitting, in a quiet room, with the timer on. Use the Desmos link for Math, just as you will in Bluebook.</li>
-      <li>Never leave a question blank: there is no penalty for guessing.</li>
-      <li>After the test, start with the "Focus on these topics next" list, and read the <b>trap</b> notes on every question you missed.</li>
-      <li>Get some sleep. A rested brain is worth more than one more practice module.</li>
-    </ul>
-  </div>
-  <p class="small muted">All questions on this site are original practice material. Researchers, studies and story characters named in passages are fictional unless they describe well-known historical or scientific facts. SAT® is a trademark registered by the College Board, which is not affiliated with and does not endorse this site. Blueprint figures come from the College Board's published Digital SAT specifications; sources are listed in <a href="research/blueprint.md">research/blueprint.md</a>.</p>
-</main>
-<script src="js/common.js"></script>
 <script>
-(function () {
-  const labels = { rw1: 'Reading and Writing, Module 1', rw2: 'Reading and Writing, Module 2', m1: 'Math, Module 1', m2: 'Math, Module 2' };
-  ['A', 'B'].forEach(t => {
-    const st = SAT.loadState(t), el = document.getElementById('status' + t), go = document.getElementById('go' + t);
-    if (!st || st.phase === 'intro') { el.textContent = 'Not started.'; return; }
-    if (st.phase === 'done') { el.innerHTML = '<span class="pill good">Completed</span> Open it to see the score report and review.'; go.textContent = 'View report'; return; }
-    const key = SAT.SEQ[st.mi].key;
-    el.innerHTML = '<span class="pill flag">In progress</span> ' + (st.phase === 'break' ? 'Break before Math' : labels[key]);
-    go.textContent = 'Continue Test ' + t;
-  });
-  document.querySelectorAll('[data-reset]').forEach(b => b.onclick = () => {
-    const t = b.dataset.reset;
-    if (confirm('Reset Practice Test ' + t + '? All answers and timers for this test will be deleted.')) { SAT.resetState(t); location.reload(); }
+(function(){
+  var rail=document.getElementById('rail');
+  function step(d){var w=rail.firstElementChild?rail.firstElementChild.getBoundingClientRect().width+20:300;rail.scrollBy({left:d*w,behavior:'smooth'});}
+  document.getElementById('prev').addEventListener('click',function(){step(-1);});
+  document.getElementById('next').addEventListener('click',function(){step(1);});
+  rail.tabIndex=0;
+  rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();step(1);}if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}});
+
+  var lines=[
+    ['I love you very, very, very, very much, Kanchi','English'],
+    ['जि छन्त मतिना याना','Newari (Nepal Bhasa): ji chhanta matinā yānā'],
+    ['Ich liebe dich','German'],
+    ['Te quiero','Spanish'],
+    ['Je t’aime','French'],
+    ['Ti amo','Italian'],
+    ['मैं तुमसे प्यार करता हूँ','Hindi']
+  ];
+  var i=0,line=document.getElementById('line');
+  document.getElementById('tell').addEventListener('click',function(){
+    var l=lines[i%lines.length];i++;
+    line.innerHTML='';
+    line.appendChild(document.createTextNode(l[0]));
+    var s=document.createElement('small');s.textContent=l[1];line.appendChild(s);
+    for(var k=0;k<10;k++){
+      var h=document.createElement('span');h.className='heart';h.textContent='♥';
+      h.style.left=(10+Math.random()*80)+'%';h.style.animationDelay=(Math.random()*.6)+'s';
+      h.style.fontSize=(20+Math.random()*26)+'px';
+      document.body.appendChild(h);
+      setTimeout(function(x){x.remove();}.bind(null,h),3200);
+    }
   });
 })();
 </script>
