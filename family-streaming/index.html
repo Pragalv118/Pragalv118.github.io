@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Family streaming | Pragalv Pradhan</title>
+<title>Family streaming | Aryan</title>
 <style>
 :root{--ink:#10291f;--green:#17523b;--muted:#53655d;--line:#cfdad4;
   --sans:"Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
@@ -41,7 +41,7 @@ output{font-size:40px;line-height:1.2;font-weight:600;font-variant-numeric:tabul
 <body>
 <div class="page">
 <header class="intro">
-  <p class="who">Pragalv Pradhan</p>
+  <p class="who">Aryan</p>
   <div><h1>Streaming for our family</h1>
   <p>Family only. Pick a plan for one year and message me. I'll help you set it up.</p></div>
   <small>Not affiliated with or endorsed by Spotify or Netflix.</small>
@@ -68,8 +68,8 @@ $("plans").innerHTML = Object.entries(CENTS).map(([n, c], i) => `<label class="p
 function update() {
   const plan = document.querySelector("[name=plan]:checked").value;
   $("total").textContent = euro(CENTS[plan]);
-  $("send").href = wa(`Hi Pragalv, family request: ${plan} for 1 year, ${euro(CENTS[plan])}.`);
-  $("ask").href = wa(`Hi Pragalv, family request: ${plan}, but for fewer than 12 months. Can we talk about it?`);
+  $("send").href = wa(`Hi Aryan, family request: ${plan} for 1 year, ${euro(CENTS[plan])}.`);
+  $("ask").href = wa(`Hi Aryan, family request: ${plan}, but for fewer than 12 months. Can we talk about it?`);
 }
 addEventListener("change", update);
 update();
