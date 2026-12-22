@@ -22,16 +22,17 @@ footer{text-align:center;font-size:15px;color:#6d665c;padding:40px 20px}
 <header><h1>What does a year of streaming cost?</h1>
 <p>A student demo project. Nothing is sold here.</p></header>
 <main><h2>Try it</h2><p>Rates for 12 months: Spotify €69.99, Netflix €179.99.</p>
+<label for="w">What do you want?</label><select id="w" style="width:100%;padding:10px 0;font:inherit;border:0;border-bottom:1px solid #161514;background:transparent"><option value="both">Both</option><option value="s">Spotify</option><option value="n">Netflix</option></select>
 <label for="m">How many months do you want?</label><input id="m" type="number" min="1" step="1" inputmode="numeric" value="12">
 <p id="b" style="margin-top:24px"></p>
-<output id="t" aria-live="polite"></output><p>total for both</p></main>
+<output id="t" aria-live="polite"></output><p>total</p></main>
 <footer>Built by Pragalv Pradhan as a practice project. Not affiliated with or endorsed by Spotify or Netflix.</footer>
 <script>
 const m=document.getElementById("m");
 function calc(){
- const n=Math.max(0,Math.floor(+m.value||0)), sp=69.99*n/12, nf=179.99*n/12;
- document.getElementById("b").textContent=`Spotify €${sp.toFixed(2)} · Netflix €${nf.toFixed(2)}`;
+ const n=Math.max(0,Math.floor(+m.value||0)), w=document.getElementById("w").value, sp=w==="n"?0:69.99*n/12, nf=w==="s"?0:179.99*n/12;
+ document.getElementById("b").textContent=[w!=="n"&&`Spotify €${sp.toFixed(2)}`,w!=="s"&&`Netflix €${nf.toFixed(2)}`].filter(Boolean).join(" · ");
  document.getElementById("t").textContent="€"+(sp+nf).toFixed(2);
 }
-m.addEventListener("input",calc); calc();
+addEventListener("input",calc); calc();
 </script></body></html>
