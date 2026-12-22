@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pragalv Pradhan | Websites and Python scripts</title>
+<meta name="description" content="One-page websites, website updates and small Python scripts by Pragalv Pradhan.">
+<style>
+:root{--ink:#1d1c1b;--ivory:#f7f3ea;--gold:#b59a66;--muted:#665f55;--line:#e5ddcd;
+  --serif:"Didot","Bodoni 72","Playfair Display","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ivory);color:var(--ink);font:17px/1.6 var(--sans)}
+.draft{background:#fff3cd;color:#4d3a00;padding:10px 20px;text-align:center;font-size:15px}
+header{background:radial-gradient(90% 130% at 72% 0%,#5a544c 0%,#35322f 42%,#232221 100%);color:var(--ivory);padding:28px 24px 84px}
+.wrap{max-width:960px;margin:0 auto}
+nav{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+nav a{color:var(--ivory)}
+nav span{font:400 21px/1.5 var(--serif)}
+h1{font:400 clamp(36px,6.4vw,60px)/1.12 var(--serif);max-width:13em;margin-top:72px;text-wrap:balance}
+header p{margin-top:18px;max-width:34em;color:#dccba6}
+main{max-width:1008px;margin:0 auto;padding:64px 24px}
+h2{font:400 32px/1.2 var(--serif);margin-bottom:22px}
+h3{font:400 23px/1.3 var(--serif)}
+section+section{margin-top:64px}
+fieldset{border:0}
+legend,.lab{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+.packs{border-top:1px solid var(--gold)}
+.pack{display:grid;grid-template-columns:24px 1fr auto;gap:4px 16px;align-items:start;padding:20px 12px;border-bottom:1px solid var(--line);cursor:pointer}
+.pack:has(:checked){background:#fff}
+.pack input{margin-top:8px;width:18px;height:18px;accent-color:var(--ink)}
+.pack p{color:var(--muted)}
+.price{font-weight:600;padding-top:3px}
+.order{background:#fff;border-top:2px solid var(--gold);padding:36px;margin-top:32px;box-shadow:0 24px 60px rgba(29,28,27,.1)}
+textarea{width:100%;min-height:110px;padding:12px;font:inherit;color:inherit;border:1px solid #8d8577;border-radius:2px;resize:vertical}
+output{display:block;margin-top:22px;font:400 32px/1.3 var(--serif)}
+.small{color:var(--muted);font-size:15px}
+.btn{display:block;margin-top:20px;padding:14px 18px;font-weight:600;text-align:center;text-decoration:none;background:var(--ink);color:#fff;border-radius:2px}
+.btn:hover{background:#3b3834}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.work p{margin:6px 0 10px;color:var(--muted)}
+.work a,footer a{color:var(--ink)}
+ol{padding-left:1.3em;max-width:40em}li{padding:5px 0 5px 6px}
+footer{padding:32px 24px;text-align:center;font-size:15px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:600px){h1{margin-top:44px}header{padding-bottom:56px}main{padding:44px 18px}.work{grid-template-columns:1fr;gap:28px}.pack{grid-template-columns:24px 1fr}.price{grid-column:2}.order{padding:26px 20px}}
+</style>
+</head>
+<body>
+<p class="draft">Draft preview. Before launch: add prices, legal notice and privacy notice.</p>
+<header><div class="wrap">
+  <nav><span>Pragalv Pradhan</span><a href="../">My CV</a></nav>
+  <h1>Simple websites and small Python tools</h1>
+  <p>I'm a Computer Science student at Constructor University Bremen. I build with HTML, CSS and Python, with help from AI coding tools.</p>
+</div></header>
+<main>
+<section aria-labelledby="choose">
+  <h2 id="choose">Choose a service</h2>
+  <fieldset><legend>What do you need?</legend><div class="packs" id="packs"></div></fieldset>
+  <div class="order">
+    <label class="lab" for="details">Tell me about it (optional)</label>
+    <textarea id="details" maxlength="600" placeholder="For example: a page for my café with opening hours and photos"></textarea>
+    <output id="summary"></output>
+    <p class="small">Your message is an enquiry, not a binding order. No payment is taken on this page.</p>
+    <a class="btn" id="send" target="_blank" rel="noopener noreferrer">Ask on WhatsApp</a>
+  </div>
+</section>
+<section>
+  <h2>Projects</h2>
+  <div class="work">
+    <div><h3>Smart File Organizer</h3><p>A Python command-line tool that sorts a cluttered folder by file type, with preview and undo.</p><a href="https://github.com/Pragalv118/smart-file-organizer">View the code</a></div>
+    <div><h3>Personal CV website</h3><p>My own CV as a responsive page hosted on GitHub.</p><a href="../">View the site</a></div>
+  </div>
+</section>
+<section>
+  <h2>How it works</h2>
+  <ol><li>Choose a service and send me a message.</li><li>We agree on scope, price and delivery date in the chat.</li><li>I start once we've both confirmed, and send you an invoice.</li></ol>
+</section>
+</main>
+<footer>&copy; 2026 Pragalv Pradhan</footer>
+<script>
+const PHONE = "9779761819487";
+// Set price to a number in euros, e.g. 100. null shows "Price on request".
+const SERVICES = [
+  { name: "One-page website", text: "A portfolio, event or small business page for phone and laptop.", price: null },
+  { name: "Website update", text: "Changes to a page you already have.", price: null },
+  { name: "Python script", text: "A small tool for a repetitive job, such as sorting files.", price: null }
+];
+const $ = id => document.getElementById(id);
+const priceText = s => s.price === null ? "Price on request" : "From €" + s.price.toFixed(2);
+$("packs").innerHTML = SERVICES.map((s, i) => `<label class="pack"><input type="radio" name="service" value="${i}"${i ? "" : " checked"}><span><h3>${s.name}</h3><p>${s.text}</p></span><span class="price">${priceText(s)}</span></label>`).join("");
+function update() {
+  const s = SERVICES[document.querySelector("[name=service]:checked").value];
+  const details = $("details").value.trim();
+  $("summary").textContent = `${s.name}: ${priceText(s).toLowerCase()}`;
+  const text = `Hello Pragalv, I'd like to ask about: ${s.name} (${priceText(s).toLowerCase()}).` + (details ? `\nDetails: ${details}` : "");
+  $("send").href = `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+}
+addEventListener("input", update);
+update();
+</script>
+</body>
+</html>
