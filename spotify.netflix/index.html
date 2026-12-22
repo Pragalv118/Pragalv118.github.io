@@ -1,46 +1,109 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Demo: streaming cost calculator</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<meta name="description" content="A student demo project. Nothing is sold here.">
 <style>
+:root{--ink:#1d1c1b;--ivory:#f7f3ea;--gold:#b59a66;--muted:#665f55;--line:#e5ddcd;
+  --serif:"Didot","Bodoni 72","Playfair Display","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#f6f3ee;color:#161514;font:18px/1.65 Karla,system-ui,sans-serif}
-h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05}
-header{background:radial-gradient(120% 140% at 80% 0%,#3a3632 0%,#161514 60%);color:#f6f3ee;padding:96px 20px 140px;text-align:center}
-header p{margin-top:20px;font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:#cbb58b}
-h1{font-size:clamp(44px,9vw,80px);max-width:720px;margin:auto}
-h2{font-size:36px;margin-bottom:8px}
-main{max-width:600px;margin:-80px auto 0;background:#fff;padding:44px 36px;border-top:3px solid #b59a66;box-shadow:0 30px 60px rgba(22,21,20,.12)}
-label{display:block;margin:22px 0 6px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6d665c}
-input{width:100%;padding:10px 0;font:inherit;border:0;border-bottom:1px solid #161514;background:transparent;color:#161514}
-input:focus{outline:0;border-bottom:3px solid #b59a66}
-output{display:block;font:600 64px "Cormorant Garamond",Georgia,serif;margin-top:36px;border-top:1px solid #e4ded3;padding-top:20px}
-footer{text-align:center;font-size:15px;color:#6d665c;padding:40px 20px}
-@media(max-width:640px){main{margin:-80px 14px 0;padding:32px 22px}}
-</style></head><body>
-<header><h1>What does a year of streaming cost?</h1>
-<p>A student demo project. Nothing is sold here.</p></header>
-<main><h2>Try it</h2><p>Rates for 12 months: Spotify €69.99, Netflix €179.99.</p>
-<label for="w">What do you want?</label><select id="w" style="width:100%;padding:10px 0;font:inherit;border:0;border-bottom:1px solid #161514;background:transparent"><option value="both">Both</option><option value="s">Spotify</option><option value="n">Netflix</option></select>
-<label for="m">How many months do you want?</label><input id="m" type="number" min="1" step="1" inputmode="numeric" value="12">
-<p id="b" style="margin-top:24px"></p>
-<output id="t" aria-live="polite"></output><p>total</p><a id="share" href="https://wa.me/?text=My%20estimate%3A%20Spotify%20and%20Netflix%20for%2012%20months%20is%20about%20%E2%82%AC249.98." style="display:block;text-align:center;margin-top:24px;padding:14px;background:#161514;color:#fff;text-decoration:none;font-weight:600">Share on WhatsApp</a><button id="copy" type="button" style="display:block;width:100%;margin-top:10px;padding:13px;border:1px solid #161514;background:transparent;font:inherit;cursor:pointer">Copy message</button></main>
-<footer>Built by Pragalv Pradhan as a practice project. Not affiliated with or endorsed by Spotify or Netflix.</footer>
+body{background:var(--ivory);color:var(--ink);font:17px/1.6 var(--sans)}
+header{background:radial-gradient(90% 130% at 72% 0%,#5a544c 0%,#35322f 42%,#232221 100%);color:var(--ivory);padding:80px 24px 150px;text-align:center}
+h1{font:400 clamp(36px,7vw,64px)/1.12 var(--serif);max-width:15em;margin:0 auto;text-wrap:balance}
+header p{margin-top:20px;color:#dccba6}
+main{position:relative;width:calc(100% - 32px);max-width:560px;margin:-90px auto 0;background:#fff;padding:40px;border-top:2px solid var(--gold);box-shadow:0 24px 60px rgba(29,28,27,.13)}
+h2{font:400 28px/1.2 var(--serif)}
+.rates{margin-top:8px;color:var(--muted)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+label{display:block;margin-bottom:6px;font-size:15px;font-weight:600}
+select,input{width:100%;height:48px;padding:0 12px;font:inherit;color:inherit;background:#fff;border:1px solid #8d8577;border-radius:2px}
+.result{margin-top:30px;padding-top:22px;border-top:1px solid var(--gold)}
+output{display:block;font:400 clamp(44px,12vw,60px)/1.15 var(--serif);font-variant-numeric:lining-nums;overflow-wrap:anywhere}
+#note{color:var(--muted)}
+#note.error{color:#9b2c1f}
+.actions{display:grid;gap:12px;margin-top:26px}
+.btn{display:block;width:100%;padding:13px 16px;font:600 16px/1.4 var(--sans);text-align:center;text-decoration:none;border:1px solid var(--ink);border-radius:2px;cursor:pointer;color:var(--ink);background:#fff}
+.btn:hover{background:var(--ivory)}
+.primary{background:var(--ink);color:#fff}
+.primary:hover{background:#3b3834}
+.btn:disabled,.btn[aria-disabled=true]{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{padding:44px 24px;text-align:center;font-size:15px;color:var(--muted)}
+@media(max-width:480px){header{padding:56px 20px 130px}main{padding:28px 22px}.fields{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>What does a year of streaming cost?</h1>
+  <p>A student demo project. Nothing is sold here.</p>
+</header>
+<main>
+  <h2>Price calculator</h2>
+  <p class="rates">Example rates for 12 months: Spotify €69.99, Netflix €179.99.</p>
+  <div class="fields">
+    <div>
+      <label for="plan">Plan</label>
+      <select id="plan"><option>Both</option><option>Spotify</option><option>Netflix</option></select>
+    </div>
+    <div>
+      <label for="months">How many months</label>
+      <input id="months" type="number" min="1" max="999" step="1" inputmode="numeric" value="12" aria-describedby="note">
+    </div>
+  </div>
+  <div class="result">
+    <output id="total" for="plan months">€249.98</output>
+    <p id="note" aria-live="polite"></p>
+  </div>
+  <div class="actions">
+    <a id="send" class="btn primary" target="_blank" rel="noopener noreferrer">Send test message on WhatsApp</a>
+    <button id="copy" class="btn" type="button">Copy message</button>
+  </div>
+</main>
+<footer>Not affiliated with or endorsed by Spotify or Netflix.</footer>
 <script>
-const m=document.getElementById("m");
-function calc(){
- const n=Math.max(0,Math.floor(+m.value||0)), w=document.getElementById("w").value, sp=w==="n"?0:69.99*n/12, nf=w==="s"?0:179.99*n/12;
- document.getElementById("b").textContent=[w!=="n"&&`Spotify €${sp.toFixed(2)}`,w!=="s"&&`Netflix €${nf.toFixed(2)}`].filter(Boolean).join(" · ");
- const total="€"+(sp+nf).toFixed(2);
- document.getElementById("t").textContent=total;
- const what=w==="s"?"Spotify":w==="n"?"Netflix":"Spotify and Netflix";
- document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent(`My estimate: ${what} for ${n} ${n===1?"month":"months"} is about ${total}.`);
+const $ = id => document.getElementById(id);
+const PHONE = "9779761819487";
+const YEARLY_CENTS = { Spotify: 6999, Netflix: 17999, Both: 6999 + 17999 };
+let message = "", copyTimer;
+
+function update() {
+  const plan = $("plan").value, months = Number($("months").value);
+  const valid = Number.isInteger(months) && months >= 1 && months <= 999;
+  $("note").classList.toggle("error", !valid);
+  $("months").setAttribute("aria-invalid", String(!valid));
+  $("copy").disabled = !valid;
+  if (!valid) {
+    message = "";
+    $("total").textContent = "€–";
+    $("note").textContent = "Enter a whole number of months from 1 to 999.";
+    $("send").removeAttribute("href");
+    $("send").setAttribute("aria-disabled", "true");
+    return;
+  }
+  const total = (Math.round(YEARLY_CENTS[plan] * months / 12) / 100).toFixed(2);
+  message = `TEST (student demo, not an order): ${plan}, ${months} month(s), estimate €${total}.`;
+  $("total").textContent = "€" + total;
+  $("note").textContent = `Estimate for ${months} ${months === 1 ? "month" : "months"}`;
+  $("send").href = `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
+  $("send").removeAttribute("aria-disabled");
 }
-document.getElementById("copy").onclick=async e=>{
- const text=new URL(document.getElementById("share").href).searchParams.get("text");
- try{await navigator.clipboard.writeText(text);e.target.textContent="Copied";}catch{prompt("Copy this message:",text);}
- setTimeout(()=>e.target.textContent="Copy message",2000);
-};
-addEventListener("input",calc); calc();
-</script></body></html>
+
+$("copy").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(message);
+    $("copy").textContent = "Copied";
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => { $("copy").textContent = "Copy message"; }, 2000);
+  } catch {
+    prompt("Copy this message:", message);
+  }
+});
+$("plan").addEventListener("change", update);
+$("months").addEventListener("input", update);
+update();
+</script>
+</body>
+</html>
