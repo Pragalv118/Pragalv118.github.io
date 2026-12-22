@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo: streaming cost calculator</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#1b0b0a;color:#fbeedc;font:18px/1.65 Karla,system-ui,sans-serif}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;line-height:1.1}
+.leopard{background-color:#c9852b;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='%238a4a12' stroke='%231b0b0a' stroke-width='9' stroke-linecap='round'%3E%3Ccircle cx='45' cy='45' r='17' stroke-dasharray='62 30' transform='rotate(20 45 45)'/%3E%3Ccircle cx='160' cy='60' r='15' stroke-dasharray='55 28' transform='rotate(140 160 60)'/%3E%3Ccircle cx='95' cy='145' r='18' stroke-dasharray='68 30' transform='rotate(260 95 145)'/%3E%3Ccircle cx='195' cy='170' r='14' stroke-dasharray='50 26' transform='rotate(75 195 170)'/%3E%3Ccircle cx='20' cy='190' r='13' stroke-dasharray='46 24' transform='rotate(200 20 190)'/%3E%3Ccircle cx='125' cy='12' r='12' stroke-dasharray='42 22' transform='rotate(300 125 12)'/%3E%3C/g%3E%3Cg fill='%231b0b0a'%3E%3Cellipse cx='110' cy='90' rx='6' ry='4' transform='rotate(35 110 90)'/%3E%3Cellipse cx='15' cy='110' rx='5' ry='3' transform='rotate(-20 15 110)'/%3E%3Cellipse cx='175' cy='125' rx='5' ry='3.5' transform='rotate(60 175 125)'/%3E%3Cellipse cx='60' cy='100' rx='4' ry='3' transform='rotate(10 60 100)'/%3E%3Cellipse cx='145' cy='200' rx='6' ry='3.5' transform='rotate(-40 145 200)'/%3E%3Cellipse cx='200' cy='15' rx='5' ry='3' transform='rotate(25 200 15)'/%3E%3C/g%3E%3C/svg%3E");background-size:220px 220px}
+header{padding:56px 20px}
+.box{max-width:720px;margin:0 auto;background:#1b0b0a;border:3px solid #e0a24a;border-radius:28px;padding:36px 24px;text-align:center}
+h1{font-size:clamp(40px,9vw,72px)}h2{font-size:36px;color:#e0a24a;margin-bottom:12px}
+main{max-width:720px;margin:auto;padding:48px 20px}
+label{display:block;margin:16px 0 6px}
+input{width:100%;padding:12px;font:inherit;border-radius:10px;border:2px solid #a8631b;background:#2a1210;color:#fbeedc}
+output{display:block;font:600 48px "Cormorant Garamond",Georgia,serif;color:#e8456b;margin-top:24px}
+footer{text-align:center;font-size:15px;opacity:.75;padding:32px 20px}
+</style></head><body>
+<header class="leopard"><div class="box"><h1>What does a year of streaming cost?</h1>
+<p>A student demo project. Nothing is sold here.</p></div></header>
+<main><h2>Try it</h2><p>Type the monthly price you pay, in your own currency.</p>
+<label for="s">Spotify, per month</label><input id="s" type="number" min="0" step="any" inputmode="decimal">
+<label for="n">Netflix, per month</label><input id="n" type="number" min="0" step="any" inputmode="decimal">
+<label for="m">Number of months</label><input id="m" type="number" min="1" step="1" value="12">
+<output id="t" aria-live="polite">0.00</output><p>total for the period</p></main>
+<footer>Built by Pragalv Pradhan as a practice project. Not affiliated with or endorsed by Spotify or Netflix.</footer>
+<script>
+const v=id=>Math.max(0,+document.getElementById(id).value||0);
+addEventListener("input",()=>document.getElementById("t").textContent=((v("s")+v("n"))*v("m")).toFixed(2));
+</script></body></html>
