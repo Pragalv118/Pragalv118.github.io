@@ -21,13 +21,13 @@ footer{text-align:center;font-size:15px;color:#6d665c;padding:40px 20px}
 </style></head><body>
 <header><h1>What does a year of streaming cost?</h1>
 <p>A student demo project. Nothing is sold here.</p></header>
-<main><h2>Try it</h2><p>Type the monthly price you pay, in your own currency.</p>
-<label for="s">Spotify, per month</label><input id="s" type="number" min="0" step="any" inputmode="decimal">
-<label for="n">Netflix, per month</label><input id="n" type="number" min="0" step="any" inputmode="decimal">
+<main><h2>Try it</h2><p>Example yearly prices in euros. Change them to match what you pay.</p>
+<label for="s">Spotify, per year (€)</label><input id="s" value="69.99" type="number" min="0" step="any" inputmode="decimal">
+<label for="n">Netflix, per year (€)</label><input id="n" value="179.99" type="number" min="0" step="any" inputmode="decimal">
 <label for="m">Number of months</label><input id="m" type="number" min="1" step="1" value="12">
-<output id="t" aria-live="polite">0.00</output><p>total for the period</p></main>
+<output id="t" aria-live="polite">€249.98</output><p>total for the period</p></main>
 <footer>Built by Pragalv Pradhan as a practice project. Not affiliated with or endorsed by Spotify or Netflix.</footer>
 <script>
 const v=id=>Math.max(0,+document.getElementById(id).value||0);
-addEventListener("input",()=>document.getElementById("t").textContent=((v("s")+v("n"))*v("m")).toFixed(2));
+addEventListener("input",()=>document.getElementById("t").textContent="€"+((v("s")+v("n"))*v("m")/12).toFixed(2));
 </script></body></html>
